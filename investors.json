@@ -104,59 +104,6 @@
   "note_en": "ARK publishes its ETF holdings every day, much faster than 13F."
  },
  {
-  "id": "nps",
-  "cik": "0001608046",
-  "name": "국민연금",
-  "short": "국민연금",
-  "manager": "국민연금공단",
-  "who": "한국 국민연금이 직접 가진 미국 상장 주식이에요.",
-  "missing": "국민연금은 해외 주식 중 미국 상장 주식만 여기 나와요. 외부 운용사에 맡긴 몫은 빠져 있을 수 있어요.",
-  "name_en": "National Pension Service",
-  "short_en": "NPS (Korea)",
-  "manager_en": "Korea’s national pension fund",
-  "who_en": "US-listed stocks held directly by Korea’s National Pension Service.",
-  "missing_en": "Only US-listed stocks appear here; portions run by outside managers may be missing."
- },
- {
-  "id": "vanguard",
-  "name": "뱅가드",
-  "short": "뱅가드",
-  "manager": "살림 람지(CEO)",
-  "cik": [
-   "0002100119",
-   "0002100121",
-   "0000947529",
-   "0000933478",
-   "0001984256",
-   "0000217448",
-   "0001680208",
-   "0001550100",
-   "0001767306",
-   "0001811242"
-  ],
-  "who": "세계 최대 인덱스펀드 운용사예요. 대부분 고객 돈으로 지수를 그대로 따라 사기 때문에, 매매는 CEO의 판단이라기보다 돈이 들어오고 나간 결과예요.",
-  "note": "뱅가드는 본사 대신 자회사 10곳이 13F를 나눠서 내요. 여기서는 10곳을 모두 합쳤어요.",
-  "name_en": "Vanguard",
-  "short_en": "Vanguard",
-  "manager_en": "Salim Ramji (CEO)",
-  "who_en": "The world’s largest index fund manager. Most of its money tracks indexes, so trades reflect client inflows and outflows, not the CEO’s picks.",
-  "note_en": "Vanguard files 13Fs through 10 subsidiaries instead of the parent company. This page adds all 10 together."
- },
- {
-  "id": "blackrock",
-  "cik": "0002012383",
-  "name": "블랙록",
-  "short": "블랙록",
-  "manager": "래리 핑크(CEO)",
-  "who": "세계 최대 자산운용사예요. iShares ETF 같은 인덱스펀드가 많아서, 매매는 CEO의 판단이라기보다 고객 돈이 들어오고 나간 결과예요.",
-  "note": "2024년 지주회사 개편으로 공시 회사가 새 BlackRock, Inc.로 바뀌었어요.",
-  "name_en": "BlackRock",
-  "short_en": "BlackRock",
-  "manager_en": "Larry Fink (CEO)",
-  "who_en": "The world’s largest asset manager. Much of it is index funds such as iShares ETFs, so trades mostly reflect client flows, not the CEO’s picks.",
-  "note_en": "After a 2024 holding-company reorganization, the filer is the new BlackRock, Inc."
- },
- {
   "id": "soros",
   "cik": "0001029160",
   "name": "소로스 펀드",
@@ -253,5 +200,58 @@
   "short_en": "Trian",
   "manager_en": "Nelson Peltz",
   "who_en": "Nelson Peltz’s activist fund, known for board fights with giants such as P&G and Disney."
+ },
+ {
+  "id": "nps",
+  "cik": "0001608046",
+  "name": "국민연금",
+  "short": "국민연금",
+  "manager": "국민연금공단",
+  "who": "한국 국민연금이 직접 가진 미국 상장 주식이에요.",
+  "missing": "국민연금은 해외 주식 중 미국 상장 주식만 여기 나와요. 외부 운용사에 맡긴 몫은 빠져 있을 수 있어요.",
+  "name_en": "National Pension Service",
+  "short_en": "NPS (Korea)",
+  "manager_en": "Korea’s national pension fund",
+  "who_en": "US-listed stocks held directly by Korea’s National Pension Service.",
+  "missing_en": "Only US-listed stocks appear here; portions run by outside managers may be missing."
+ },
+ {
+  "id": "vanguard",
+  "name": "뱅가드",
+  "short": "뱅가드",
+  "manager": "살림 람지(CEO)",
+  "cik": [
+   "0002100119",
+   "0002100121",
+   "0000947529",
+   "0000933478",
+   "0001984256",
+   "0000217448",
+   "0001680208",
+   "0001550100",
+   "0001767306",
+   "0001811242"
+  ],
+  "who": "세계 최대 인덱스펀드 운용사예요. 대부분 고객 돈으로 지수를 그대로 따라 사기 때문에, 매매는 CEO의 판단이라기보다 돈이 들어오고 나간 결과예요.",
+  "note": "뱅가드는 본사 대신 자회사 10곳이 13F를 나눠서 내요. 여기서는 10곳을 모두 합쳤어요.",
+  "name_en": "Vanguard",
+  "short_en": "Vanguard",
+  "manager_en": "Salim Ramji (CEO)",
+  "who_en": "The world’s largest index fund manager. Most of its money tracks indexes, so trades reflect client inflows and outflows, not the CEO’s picks.",
+  "note_en": "Vanguard files 13Fs through 10 subsidiaries instead of the parent company. This page adds all 10 together."
+ },
+ {
+  "id": "blackrock",
+  "cik": "0002012383",
+  "name": "블랙록",
+  "short": "블랙록",
+  "manager": "래리 핑크(CEO)",
+  "who": "세계 최대 자산운용사예요. iShares ETF 같은 인덱스펀드가 많아서, 매매는 CEO의 판단이라기보다 고객 돈이 들어오고 나간 결과예요.",
+  "note": "2024년 지주회사 개편으로 공시 회사가 새 BlackRock, Inc.로 바뀌었어요.",
+  "name_en": "BlackRock",
+  "short_en": "BlackRock",
+  "manager_en": "Larry Fink (CEO)",
+  "who_en": "The world’s largest asset manager. Much of it is index funds such as iShares ETFs, so trades mostly reflect client flows, not the CEO’s picks.",
+  "note_en": "After a 2024 holding-company reorganization, the filer is the new BlackRock, Inc."
  }
 ]
