@@ -33,6 +33,10 @@ jobs:
           OPENFIGI_API_KEY: ${{ secrets.OPENFIGI_API_KEY }}   # 없어도 됨 (있으면 새 종목 찾기가 빨라짐)
         run: python scripts/fetch_13f.py
 
+      - name: 최근 뉴스 받기 (실패해도 계속)
+        continue-on-error: true
+        run: python scripts/fetch_news.py
+
       - name: 바뀐 데이터가 있으면 커밋
         run: |
           git config user.name "github-actions[bot]"

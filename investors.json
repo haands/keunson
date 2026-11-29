@@ -13,7 +13,9 @@
   "manager_en": "Warren Buffett",
   "who_en": "The holding company Warren Buffett has built for more than 60 years.",
   "note_en": "Greg Abel has been CEO since 2026, with Buffett staying on as chairman. Smaller positions are often picked by other portfolio managers.",
-  "missing_en": "Berkshire’s stakes in five Japanese trading houses and wholly owned businesses such as BNSF and GEICO are not in this filing."
+  "missing_en": "Berkshire’s stakes in five Japanese trading houses and wholly owned businesses such as BNSF and GEICO are not in this filing.",
+  "news_ko": "\"워런 버핏\" OR 버크셔",
+  "news_en": "\"Warren Buffett\" OR \"Berkshire Hathaway\""
  },
  {
   "id": "pershing",
@@ -27,7 +29,9 @@
   "short_en": "Pershing Square",
   "manager_en": "Bill Ackman",
   "who_en": "Bill Ackman’s hedge fund, known for big bets on a handful of stocks.",
-  "note_en": "Since Q2 2026 the filer has been Pershing Square Inc. instead of Pershing Square Capital Management. The \"Pershing Square Inc.\" (PS) line is listed stock of the filer’s own company."
+  "note_en": "Since Q2 2026 the filer has been Pershing Square Inc. instead of Pershing Square Capital Management. The \"Pershing Square Inc.\" (PS) line is listed stock of the filer’s own company.",
+  "news_ko": "\"빌 애크먼\" OR \"퍼싱 스퀘어\"",
+  "news_en": "\"Bill Ackman\" OR \"Pershing Square\""
  },
  {
   "id": "duquesne",
@@ -39,7 +43,9 @@
   "name_en": "Duquesne Family Office",
   "short_en": "Duquesne",
   "manager_en": "Stanley Druckenmiller",
-  "who_en": "Stanley Druckenmiller’s family office, which invests his own money."
+  "who_en": "Stanley Druckenmiller’s family office, which invests his own money.",
+  "news_ko": "드러켄밀러",
+  "news_en": "\"Stanley Druckenmiller\" OR \"Duquesne Family Office\""
  },
  {
   "id": "bridgewater",
@@ -51,7 +57,9 @@
   "name_en": "Bridgewater",
   "short_en": "Bridgewater",
   "manager_en": "Ray Dalio (founder)",
-  "who_en": "The world’s largest hedge fund, founded by Ray Dalio, who stepped back from running it in 2022."
+  "who_en": "The world’s largest hedge fund, founded by Ray Dalio, who stepped back from running it in 2022.",
+  "news_ko": "브리지워터 OR \"레이 달리오\"",
+  "news_en": "\"Bridgewater Associates\" OR \"Ray Dalio\""
  },
  {
   "id": "baupost",
@@ -63,7 +71,9 @@
   "name_en": "Baupost Group",
   "short_en": "Baupost",
   "manager_en": "Seth Klarman",
-  "who_en": "The value fund run by Seth Klarman, author of Margin of Safety."
+  "who_en": "The value fund run by Seth Klarman, author of Margin of Safety.",
+  "news_ko": "\"세스 클라먼\" OR 바우포스트",
+  "news_en": "\"Seth Klarman\" OR \"Baupost\""
  },
  {
   "id": "appaloosa",
@@ -75,7 +85,9 @@
   "name_en": "Appaloosa",
   "short_en": "Appaloosa",
   "manager_en": "David Tepper",
-  "who_en": "David Tepper’s hedge fund, known for buying aggressively when markets crash."
+  "who_en": "David Tepper’s hedge fund, known for buying aggressively when markets crash.",
+  "news_ko": "\"데이비드 테퍼\" OR 아팔루사",
+  "news_en": "\"David Tepper\" OR \"Appaloosa\""
  },
  {
   "id": "himalaya",
@@ -87,7 +99,9 @@
   "name_en": "Himalaya Capital",
   "short_en": "Himalaya",
   "manager_en": "Li Lu",
-  "who_en": "Li Lu’s firm, famous for managing part of Charlie Munger’s family money."
+  "who_en": "Li Lu’s firm, famous for managing part of Charlie Munger’s family money.",
+  "news_ko": "리루 히말라야",
+  "news_en": "\"Li Lu\" Himalaya"
  },
  {
   "id": "ark",
@@ -101,7 +115,9 @@
   "short_en": "ARK",
   "manager_en": "Cathie Wood",
   "who_en": "Cathie Wood’s firm focused on disruptive technology.",
-  "note_en": "ARK publishes its ETF holdings every day, much faster than 13F."
+  "note_en": "ARK publishes its ETF holdings every day, much faster than 13F.",
+  "news_ko": "\"캐시 우드\" OR \"아크인베스트\"",
+  "news_en": "\"Cathie Wood\" OR \"ARK Invest\""
  },
  {
   "id": "soros",
@@ -113,7 +129,9 @@
   "name_en": "Soros Fund Management",
   "short_en": "Soros",
   "manager_en": "George Soros",
-  "who_en": "The firm that manages the Soros family’s money. George Soros became famous for his 1992 bet against the British pound."
+  "who_en": "The firm that manages the Soros family’s money. George Soros became famous for his 1992 bet against the British pound.",
+  "news_ko": "\"조지 소로스\" OR \"소로스 펀드\"",
+  "news_en": "\"George Soros\" OR \"Soros Fund\""
  },
  {
   "id": "icahn",
@@ -125,7 +143,9 @@
   "name_en": "Carl Icahn",
   "short_en": "Icahn",
   "manager_en": "Carl Icahn",
-  "who_en": "Carl Icahn, a pioneer of activist investing, known for buying stakes and pushing management to change."
+  "who_en": "Carl Icahn, a pioneer of activist investing, known for buying stakes and pushing management to change.",
+  "news_ko": "\"칼 아이칸\"",
+  "news_en": "\"Carl Icahn\" OR \"Icahn Enterprises\""
  },
  {
   "id": "tiger",
@@ -137,7 +157,9 @@
   "name_en": "Tiger Global",
   "short_en": "Tiger Global",
   "manager_en": "Chase Coleman",
-  "who_en": "Chase Coleman’s hedge fund, one of the “Tiger cubs” founded by protégés of Julian Robertson, with big bets on tech growth stocks."
+  "who_en": "Chase Coleman’s hedge fund, one of the “Tiger cubs” founded by protégés of Julian Robertson, with big bets on tech growth stocks.",
+  "news_ko": "\"타이거 글로벌\"",
+  "news_en": "\"Tiger Global\" OR \"Chase Coleman\""
  },
  {
   "id": "thirdpoint",
@@ -149,7 +171,9 @@
   "name_en": "Third Point",
   "short_en": "Third Point",
   "manager_en": "Dan Loeb",
-  "who_en": "Dan Loeb’s hedge fund, known for activist campaigns and pointed public letters to management."
+  "who_en": "Dan Loeb’s hedge fund, known for activist campaigns and pointed public letters to management.",
+  "news_ko": "\"댄 롭\" OR \"서드포인트\"",
+  "news_en": "\"Dan Loeb\" OR \"Third Point\""
  },
  {
   "id": "coatue",
@@ -161,7 +185,9 @@
   "name_en": "Coatue",
   "short_en": "Coatue",
   "manager_en": "Philippe Laffont",
-  "who_en": "Philippe Laffont’s hedge fund, another “Tiger cub”, known for technology investing."
+  "who_en": "Philippe Laffont’s hedge fund, another “Tiger cub”, known for technology investing.",
+  "news_ko": "코투 매니지먼트 OR \"필립 라퐁\"",
+  "news_en": "\"Coatue\" OR \"Philippe Laffont\""
  },
  {
   "id": "lonepine",
@@ -173,7 +199,9 @@
   "name_en": "Lone Pine Capital",
   "short_en": "Lone Pine",
   "manager_en": "Stephen Mandel (founder)",
-  "who_en": "The hedge fund founded by Stephen Mandel, another “Tiger cub”, focused on growth stocks."
+  "who_en": "The hedge fund founded by Stephen Mandel, another “Tiger cub”, focused on growth stocks.",
+  "news_ko": "\"론파인\" OR \"론 파인 캐피털\"",
+  "news_en": "\"Lone Pine Capital\""
  },
  {
   "id": "elliott",
@@ -187,7 +215,9 @@
   "manager_en": "Paul Singer (founder)",
   "who_en": "One of the largest activist hedge funds, founded by Paul Singer. Known in Korea for opposing the 2015 Samsung C&T merger.",
   "note": "엘리엇은 2020년부터 Elliott Management Corp 대신 Elliott Investment Management L.P. 이름으로 13F를 내요.",
-  "note_en": "Since 2020 Elliott has filed its 13F as Elliott Investment Management L.P. instead of Elliott Management Corp."
+  "note_en": "Since 2020 Elliott has filed its 13F as Elliott Investment Management L.P. instead of Elliott Management Corp.",
+  "news_ko": "\"엘리엇 매니지먼트\" OR \"엘리엇 인베스트먼트\"",
+  "news_en": "\"Elliott Management\" OR \"Elliott Investment Management\""
  },
  {
   "id": "trian",
@@ -199,7 +229,9 @@
   "name_en": "Trian Fund Management",
   "short_en": "Trian",
   "manager_en": "Nelson Peltz",
-  "who_en": "Nelson Peltz’s activist fund, known for board fights with giants such as P&G and Disney."
+  "who_en": "Nelson Peltz’s activist fund, known for board fights with giants such as P&G and Disney.",
+  "news_ko": "\"넬슨 펠츠\" OR 트라이언",
+  "news_en": "\"Nelson Peltz\" OR \"Trian Fund\""
  },
  {
   "id": "nps",
@@ -213,7 +245,10 @@
   "short_en": "NPS (Korea)",
   "manager_en": "Korea’s national pension fund",
   "who_en": "US-listed stocks held directly by Korea’s National Pension Service.",
-  "missing_en": "Only US-listed stocks appear here; portions run by outside managers may be missing."
+  "missing_en": "Only US-listed stocks appear here; portions run by outside managers may be missing.",
+  "news_ko": "국민연금 기금운용 OR 국민연금 해외주식",
+  "news_en": "\"National Pension Service\" Korea",
+  "passive": true
  },
  {
   "id": "vanguard",
@@ -238,7 +273,10 @@
   "short_en": "Vanguard",
   "manager_en": "Salim Ramji (CEO)",
   "who_en": "The world’s largest index fund manager. Most of its money tracks indexes, so trades reflect client inflows and outflows, not the CEO’s picks.",
-  "note_en": "Vanguard files 13Fs through 10 subsidiaries instead of the parent company. This page adds all 10 together."
+  "note_en": "Vanguard files 13Fs through 10 subsidiaries instead of the parent company. This page adds all 10 together.",
+  "news_ko": "뱅가드 OR \"살림 람지\"",
+  "news_en": "\"Vanguard Group\" OR \"Salim Ramji\"",
+  "passive": true
  },
  {
   "id": "blackrock",
@@ -252,6 +290,9 @@
   "short_en": "BlackRock",
   "manager_en": "Larry Fink (CEO)",
   "who_en": "The world’s largest asset manager. Much of it is index funds such as iShares ETFs, so trades mostly reflect client flows, not the CEO’s picks.",
-  "note_en": "After a 2024 holding-company reorganization, the filer is the new BlackRock, Inc."
+  "note_en": "After a 2024 holding-company reorganization, the filer is the new BlackRock, Inc.",
+  "news_ko": "블랙록 OR \"래리 핑크\"",
+  "news_en": "\"BlackRock\" OR \"Larry Fink\"",
+  "passive": true
  }
 ]

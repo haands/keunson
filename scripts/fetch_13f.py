@@ -265,6 +265,55 @@ def write_indexes(invs):
                 c["h"].append([i, 0, r["pv"], "X"])
     out = [c["m"] + [sorted(c["h"], key=lambda h: -h[1])] for c in sorted(comp.values(), key=lambda c: -c["v"])]
     write_if_changed(OUT / "search.json", {"inv": ids, "c": out})
+    write_overview(invs, ids, data)
+
+
+def write_overview(invs, ids, data):
+    """전체 보기(overview.json): 투자자 비교, 업종 비중, 큰손들이 많이 가진/같이 산/같이 판 종목.
+    지수를 따라가는 성격이 강한 곳(passive: true)은 '같이 산·판' 집계에서 뺀다."""
+    meta = {i["id"]: i for i in invs}
+    groups = data[ids[0]]["groups"] if ids else []
+    gids = [g["id"] for g in groups]
+    rows_out, comp = [], {}
+    for k, iid in enumerate(ids):
+        d, m = data[iid], meta[iid]
+        held = sorted([r for r in d["rows"] if r["v"] > 0], key=lambda r: -r["v"])
+        tot = sum(r["v"] for r in held) or 1
+        buy = sum(r["tr"] for r in d["rows"] if r["tr"] > 0)
+        sell = -sum(r["tr"] for r in d["rows"] if r["tr"] < 0)
+        sec = [round(sum(r["v"] for r in held if r["g"] == g) / tot * 100, 2) for g in gids]
+        rows_out.append({"id": iid, "short": m["short"], "short_en": m.get("short_en", m["short"]),
+                         "manager": m.get("manager", ""), "manager_en": m.get("manager_en", ""),
+                         "passive": bool(m.get("passive")), "period": d["period"], "total": round(tot, 1),
+                         "n": len(held), "top5": round(sum(r["v"] for r in held[:5]) / tot * 100, 1),
+                         "top": [held[0]["ko"], held[0]["nm"]] if held else ["", ""],
+                         "net": round(buy - sell, 1), "sec": sec})
+        if m.get("passive"):
+            continue
+        for r in d["rows"]:
+            c = comp.setdefault(r["id"], {"m": [r["id"], r["ko"], r["nm"], r["tk"], r["d"], r["de"], r["g"]],
+                                          "hold": [], "buy": [], "sell": [], "ba": 0, "sa": 0})
+            if r["v"] > 0:
+                c["hold"].append([k, round(r["v"] / tot * 100, 2)])
+            ch = "N" if r["prev"] == 0 else ("X" if r["sh"] == 0 else round((r["sh"] / r["prev"] - 1) * 100, 1))
+            if r["tr"] > 0:
+                c["buy"].append([k, ch]); c["ba"] += r["tr"]
+            elif r["tr"] < 0:
+                c["sell"].append([k, ch]); c["sa"] -= r["tr"]
+    cs = list(comp.values())
+    pop = sorted([c for c in cs if c["hold"]], key=lambda c: (-len(c["hold"]), -sum(h[1] for h in c["hold"])))[:15]
+    buys = sorted([c for c in cs if c["buy"]], key=lambda c: (-len(c["buy"]), -c["ba"]))[:12]
+    sells = sorted([c for c in cs if c["sell"]], key=lambda c: (-len(c["sell"]), -c["sa"]))[:12]
+    write_if_changed(OUT / "overview.json", {
+        "groups": groups, "inv": rows_out,
+        "active": sum(1 for r in rows_out if not r["passive"]),
+        "period": max((r["period"] for r in rows_out), default=""),
+        "filed": max((data[i]["filed"] for i in ids), default=""),
+        # [메타..., 개수, 금액(백만 달러), [[투자자 번호, 비중 또는 변화]...]]
+        "popular": [c["m"] + [len(c["hold"]), 0, sorted(c["hold"], key=lambda h: -h[1])] for c in pop],
+        "buys": [c["m"] + [len(c["buy"]), round(c["ba"], 1), c["buy"]] for c in buys],
+        "sells": [c["m"] + [len(c["sell"]), round(c["sa"], 1), c["sell"]] for c in sells],
+    })
 
 
 def main():
