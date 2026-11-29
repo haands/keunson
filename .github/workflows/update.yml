@@ -1,0 +1,62 @@
+# 매일 아침 SEC에서 13F 공시를 확인하고, 바뀐 게 있으면 데이터를 커밋한 뒤 사이트를 다시 배포한다.
+name: 13F 공시 업데이트
+
+on:
+  schedule:
+    - cron: "17 23 * * *"   # 매일 한국시간 오전 8시 17분 (UTC 23:17)
+  workflow_dispatch:         # Actions 탭에서 "Run workflow"로 바로 실행
+  push:
+    branches: [main]         # 페이지나 분류표를 고쳐서 올리면 바로 다시 배포
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: SEC에서 공시 받기
+        env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+          OPENFIGI_API_KEY: ${{ secrets.OPENFIGI_API_KEY }}   # 없어도 됨 (있으면 새 종목 찾기가 빨라짐)
+        run: python scripts/fetch_13f.py
+
+      - name: 바뀐 데이터가 있으면 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data cache
+          if git diff --staged --quiet; then
+            echo "새 공시 없음"
+          else
+            git commit -m "13F 데이터 업데이트"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

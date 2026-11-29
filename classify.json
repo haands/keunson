@@ -1,0 +1,1363 @@
+{
+ "_설명": "종목 분류표. 1순위 cusip(공시의 종목 번호), 2순위 ticker(티커)로 이름·업종을 직접 정한다. 둘 다 없으면 SEC 업종코드로 자동 분류한다. 같은 회사의 여러 주식은 id를 같게 하면 합쳐진다. g는 groups의 id 중 하나.",
+ "groups": [
+  {
+   "id": "tech",
+   "name": "기술·통신",
+   "noun": "기술주",
+   "name_en": "Tech & Telecom",
+   "noun_en": "tech"
+  },
+  {
+   "id": "fin",
+   "name": "금융",
+   "noun": "금융주",
+   "name_en": "Financials",
+   "noun_en": "financials"
+  },
+  {
+   "id": "cons",
+   "name": "소비재·미디어",
+   "noun": "소비재주",
+   "name_en": "Consumer & Media",
+   "noun_en": "consumer & media"
+  },
+  {
+   "id": "health",
+   "name": "헬스케어",
+   "noun": "헬스케어주",
+   "name_en": "Healthcare",
+   "noun_en": "healthcare"
+  },
+  {
+   "id": "indus",
+   "name": "산업·소재",
+   "noun": "산업·소재주",
+   "name_en": "Industrials & Materials",
+   "noun_en": "industrials & materials"
+  },
+  {
+   "id": "energy",
+   "name": "에너지·유틸리티",
+   "noun": "에너지주",
+   "name_en": "Energy & Utilities",
+   "noun_en": "energy & utilities"
+  },
+  {
+   "id": "etc",
+   "name": "ETF·기타",
+   "noun": "ETF·기타 종목",
+   "name_en": "ETFs & Other",
+   "noun_en": "ETFs & other"
+  }
+ ],
+ "cusip": {
+  "037833100": {
+   "id": "aapl",
+   "ko": "애플",
+   "tk": "AAPL",
+   "g": "tech",
+   "d": "아이폰·맥",
+   "nm": "Apple",
+   "de": "iPhone & Mac"
+  },
+  "02079K305": {
+   "id": "googl",
+   "ko": "알파벳",
+   "tk": "GOOGL·GOOG",
+   "g": "tech",
+   "d": "구글 검색·유튜브",
+   "nm": "Alphabet",
+   "de": "Google search & YouTube"
+  },
+  "02079K107": {
+   "id": "googl",
+   "ko": "알파벳",
+   "tk": "GOOGL·GOOG",
+   "g": "tech",
+   "d": "구글 검색·유튜브",
+   "nm": "Alphabet",
+   "de": "Google search & YouTube"
+  },
+  "92343E102": {
+   "id": "vrsn",
+   "ko": "베리사인",
+   "tk": "VRSN",
+   "g": "tech",
+   "d": ".com 도메인 관리",
+   "nm": "VeriSign",
+   "de": ".com domain registry"
+  },
+  "T19377109": {
+   "id": "bend",
+   "ko": "벤딩 스푼스",
+   "tk": "",
+   "g": "tech",
+   "d": "에버노트·위트랜스퍼 운영사",
+   "nm": "Bending Spoons",
+   "de": "Owner of Evernote & WeTransfer"
+  },
+  "025816109": {
+   "id": "axp",
+   "ko": "아메리칸 익스프레스",
+   "tk": "AXP",
+   "g": "fin",
+   "d": "신용카드",
+   "nm": "American Express",
+   "de": "Credit cards"
+  },
+  "060505104": {
+   "id": "bac",
+   "ko": "뱅크오브아메리카",
+   "tk": "BAC",
+   "g": "fin",
+   "d": "은행",
+   "nm": "Bank of America",
+   "de": "Banking"
+  },
+  "615369105": {
+   "id": "mco",
+   "ko": "무디스",
+   "tk": "MCO",
+   "g": "fin",
+   "d": "신용평가",
+   "nm": "Moody's",
+   "de": "Credit ratings"
+  },
+  "H1467J104": {
+   "id": "cb",
+   "ko": "처브",
+   "tk": "CB",
+   "g": "fin",
+   "d": "손해보험",
+   "nm": "Chubb",
+   "de": "Property & casualty insurance"
+  },
+  "02005N100": {
+   "id": "ally",
+   "ko": "앨라이 파이낸셜",
+   "tk": "ALLY",
+   "g": "fin",
+   "d": "자동차 대출·온라인 은행",
+   "nm": "Ally Financial",
+   "de": "Auto loans & online bank"
+  },
+  "14040H105": {
+   "id": "cof",
+   "ko": "캐피털 원",
+   "tk": "COF",
+   "g": "fin",
+   "d": "신용카드·은행",
+   "nm": "Capital One",
+   "de": "Credit cards & banking"
+  },
+  "47233W109": {
+   "id": "jef",
+   "ko": "제프리스",
+   "tk": "JEF",
+   "g": "fin",
+   "d": "투자은행",
+   "nm": "Jefferies",
+   "de": "Investment banking"
+  },
+  "191216100": {
+   "id": "ko",
+   "ko": "코카콜라",
+   "tk": "KO",
+   "g": "cons",
+   "d": "음료",
+   "nm": "Coca-Cola",
+   "de": "Beverages"
+  },
+  "500754106": {
+   "id": "khc",
+   "ko": "크래프트 하인즈",
+   "tk": "KHC",
+   "g": "cons",
+   "d": "가공식품",
+   "nm": "Kraft Heinz",
+   "de": "Packaged foods"
+  },
+  "501044101": {
+   "id": "kr",
+   "ko": "크로거",
+   "tk": "KR",
+   "g": "cons",
+   "d": "슈퍼마켓",
+   "nm": "Kroger",
+   "de": "Grocery stores"
+  },
+  "55616P104": {
+   "id": "m",
+   "ko": "메이시스",
+   "tk": "M",
+   "g": "cons",
+   "d": "백화점",
+   "nm": "Macy's",
+   "de": "Department stores"
+  },
+  "166764100": {
+   "id": "cvx",
+   "ko": "셰브런",
+   "tk": "CVX",
+   "g": "energy",
+   "d": "석유 메이저",
+   "nm": "Chevron",
+   "de": "Oil major"
+  },
+  "674599105": {
+   "id": "oxy",
+   "ko": "옥시덴털",
+   "tk": "OXY",
+   "g": "energy",
+   "d": "석유·가스 생산",
+   "nm": "Occidental",
+   "de": "Oil & gas production"
+  },
+  "829933100": {
+   "id": "siri",
+   "ko": "시리우스XM",
+   "tk": "SIRI",
+   "g": "cons",
+   "d": "위성 라디오",
+   "nm": "SiriusXM",
+   "de": "Satellite radio"
+  },
+  "530909308": {
+   "id": "llyv",
+   "ko": "리버티 라이브",
+   "tk": "",
+   "g": "cons",
+   "d": "라이브네이션(공연) 지분",
+   "nm": "Liberty Live",
+   "de": "Live Nation stake (concerts)"
+  },
+  "530909100": {
+   "id": "llyv",
+   "ko": "리버티 라이브",
+   "tk": "",
+   "g": "cons",
+   "d": "라이브네이션(공연) 지분",
+   "nm": "Liberty Live",
+   "de": "Live Nation stake (concerts)"
+  },
+  "650111107": {
+   "id": "nyt",
+   "ko": "뉴욕타임스",
+   "tk": "NYT",
+   "g": "cons",
+   "d": "신문·디지털 구독",
+   "nm": "New York Times",
+   "de": "News & digital subscriptions"
+  },
+  "526057104": {
+   "id": "len",
+   "ko": "레나",
+   "tk": "LEN",
+   "g": "indus",
+   "d": "주택 건설",
+   "nm": "Lennar",
+   "de": "Homebuilding"
+  },
+  "526057302": {
+   "id": "len",
+   "ko": "레나",
+   "tk": "LEN",
+   "g": "indus",
+   "d": "주택 건설",
+   "nm": "Lennar",
+   "de": "Homebuilding"
+  },
+  "62944T105": {
+   "id": "nvr",
+   "ko": "NVR",
+   "tk": "NVR",
+   "g": "indus",
+   "d": "주택 건설",
+   "nm": "NVR",
+   "de": "Homebuilding"
+  },
+  "23331A109": {
+   "id": "dhi",
+   "ko": "D.R. 호튼",
+   "tk": "DHI",
+   "g": "indus",
+   "d": "주택 건설",
+   "nm": "D.R. Horton",
+   "de": "Homebuilding"
+  },
+  "546347105": {
+   "id": "lpx",
+   "ko": "루이지애나퍼시픽",
+   "tk": "LPX",
+   "g": "indus",
+   "d": "건축 자재",
+   "nm": "Louisiana-Pacific",
+   "de": "Building materials"
+  },
+  "247361702": {
+   "id": "dal",
+   "ko": "델타항공",
+   "tk": "DAL",
+   "g": "indus",
+   "d": "항공사",
+   "nm": "Delta Air Lines",
+   "de": "Airline"
+  },
+  "23918K108": {
+   "id": "dva",
+   "ko": "다비타",
+   "tk": "DVA",
+   "g": "health",
+   "d": "신장 투석",
+   "nm": "DaVita",
+   "de": "Kidney dialysis"
+  },
+  "670346105": {
+   "id": "nue",
+   "ko": "뉴코어",
+   "tk": "NUE",
+   "g": "indus",
+   "d": "철강",
+   "nm": "Nucor",
+   "de": "Steel"
+  }
+ },
+ "ticker": {
+  "MSFT": {
+   "ko": "마이크로소프트",
+   "d": "윈도우·클라우드",
+   "nm": "Microsoft",
+   "de": "Windows & cloud"
+  },
+  "NVDA": {
+   "ko": "엔비디아",
+   "d": "AI 반도체",
+   "nm": "Nvidia",
+   "de": "AI chips"
+  },
+  "AMZN": {
+   "ko": "아마존",
+   "d": "온라인 쇼핑·클라우드",
+   "g": "tech",
+   "nm": "Amazon",
+   "de": "E-commerce & cloud"
+  },
+  "GOOGL": {
+   "ko": "알파벳",
+   "d": "구글 검색·유튜브",
+   "id": "googl",
+   "nm": "Alphabet",
+   "de": "Google search & YouTube"
+  },
+  "GOOG": {
+   "ko": "알파벳",
+   "d": "구글 검색·유튜브",
+   "id": "googl",
+   "nm": "Alphabet",
+   "de": "Google search & YouTube"
+  },
+  "META": {
+   "ko": "메타",
+   "d": "페이스북·인스타그램",
+   "nm": "Meta",
+   "de": "Facebook & Instagram"
+  },
+  "TSLA": {
+   "ko": "테슬라",
+   "d": "전기차",
+   "nm": "Tesla",
+   "de": "Electric vehicles"
+  },
+  "AVGO": {
+   "ko": "브로드컴",
+   "d": "반도체",
+   "nm": "Broadcom",
+   "de": "Semiconductors"
+  },
+  "TSM": {
+   "ko": "TSMC",
+   "d": "반도체 위탁생산",
+   "nm": "TSMC",
+   "de": "Chip foundry"
+  },
+  "ORCL": {
+   "ko": "오라클",
+   "d": "데이터베이스·클라우드",
+   "nm": "Oracle",
+   "de": "Databases & cloud"
+  },
+  "AMD": {
+   "ko": "AMD",
+   "d": "반도체",
+   "nm": "AMD",
+   "de": "Semiconductors"
+  },
+  "NFLX": {
+   "ko": "넷플릭스",
+   "d": "영상 스트리밍",
+   "nm": "Netflix",
+   "de": "Video streaming"
+  },
+  "CRM": {
+   "ko": "세일즈포스",
+   "d": "기업용 소프트웨어",
+   "nm": "Salesforce",
+   "de": "Enterprise software"
+  },
+  "ADBE": {
+   "ko": "어도비",
+   "d": "디자인 소프트웨어",
+   "nm": "Adobe",
+   "de": "Creative software"
+  },
+  "INTC": {
+   "ko": "인텔",
+   "d": "반도체",
+   "nm": "Intel",
+   "de": "Semiconductors"
+  },
+  "QCOM": {
+   "ko": "퀄컴",
+   "d": "모바일 반도체",
+   "nm": "Qualcomm",
+   "de": "Mobile chips"
+  },
+  "MU": {
+   "ko": "마이크론",
+   "d": "메모리 반도체",
+   "nm": "Micron",
+   "de": "Memory chips"
+  },
+  "TXN": {
+   "ko": "텍사스 인스트루먼트",
+   "d": "반도체",
+   "nm": "Texas Instruments",
+   "de": "Semiconductors"
+  },
+  "IBM": {
+   "ko": "IBM",
+   "d": "IT 서비스",
+   "nm": "IBM",
+   "de": "IT services"
+  },
+  "CSCO": {
+   "ko": "시스코",
+   "d": "네트워크 장비",
+   "nm": "Cisco",
+   "de": "Networking equipment"
+  },
+  "NOW": {
+   "ko": "서비스나우",
+   "d": "기업용 소프트웨어",
+   "nm": "ServiceNow",
+   "de": "Enterprise software"
+  },
+  "INTU": {
+   "ko": "인튜이트",
+   "d": "회계·세무 소프트웨어",
+   "nm": "Intuit",
+   "de": "Tax & accounting software"
+  },
+  "PLTR": {
+   "ko": "팔란티어",
+   "d": "데이터 분석 소프트웨어",
+   "nm": "Palantir",
+   "de": "Data analytics software"
+  },
+  "UBER": {
+   "ko": "우버",
+   "d": "차량 호출·배달",
+   "g": "tech",
+   "nm": "Uber",
+   "de": "Ride-hailing & delivery"
+  },
+  "SHOP": {
+   "ko": "쇼피파이",
+   "d": "쇼핑몰 플랫폼",
+   "nm": "Shopify",
+   "de": "E-commerce platform"
+  },
+  "SPOT": {
+   "ko": "스포티파이",
+   "d": "음악 스트리밍",
+   "nm": "Spotify",
+   "de": "Music streaming"
+  },
+  "CRWD": {
+   "ko": "크라우드스트라이크",
+   "d": "보안 소프트웨어",
+   "nm": "CrowdStrike",
+   "de": "Cybersecurity software"
+  },
+  "PANW": {
+   "ko": "팔로알토 네트웍스",
+   "d": "보안",
+   "nm": "Palo Alto Networks",
+   "de": "Cybersecurity"
+  },
+  "SNOW": {
+   "ko": "스노우플레이크",
+   "d": "데이터 클라우드",
+   "nm": "Snowflake",
+   "de": "Data cloud"
+  },
+  "ASML": {
+   "ko": "ASML",
+   "d": "반도체 장비",
+   "nm": "ASML",
+   "de": "Chipmaking equipment"
+  },
+  "AMAT": {
+   "ko": "어플라이드 머티리얼즈",
+   "d": "반도체 장비",
+   "nm": "Applied Materials",
+   "de": "Chipmaking equipment"
+  },
+  "LRCX": {
+   "ko": "램리서치",
+   "d": "반도체 장비",
+   "nm": "Lam Research",
+   "de": "Chipmaking equipment"
+  },
+  "KLAC": {
+   "ko": "KLA",
+   "d": "반도체 장비",
+   "nm": "KLA",
+   "de": "Chipmaking equipment"
+  },
+  "ARM": {
+   "ko": "ARM",
+   "d": "반도체 설계",
+   "nm": "Arm",
+   "de": "Chip design"
+  },
+  "DELL": {
+   "ko": "델",
+   "d": "컴퓨터·서버",
+   "nm": "Dell",
+   "de": "Computers & servers"
+  },
+  "COIN": {
+   "ko": "코인베이스",
+   "d": "가상자산 거래소",
+   "g": "fin",
+   "nm": "Coinbase",
+   "de": "Crypto exchange"
+  },
+  "HOOD": {
+   "ko": "로빈후드",
+   "d": "주식 거래 앱",
+   "g": "fin",
+   "nm": "Robinhood",
+   "de": "Stock trading app"
+  },
+  "XYZ": {
+   "ko": "블록",
+   "d": "결제(캐시앱)",
+   "g": "fin",
+   "nm": "Block",
+   "de": "Payments (Cash App)"
+  },
+  "PYPL": {
+   "ko": "페이팔",
+   "d": "온라인 결제",
+   "g": "fin",
+   "nm": "PayPal",
+   "de": "Online payments"
+  },
+  "V": {
+   "ko": "비자",
+   "d": "카드 결제망",
+   "g": "fin",
+   "nm": "Visa",
+   "de": "Card payment network"
+  },
+  "MA": {
+   "ko": "마스터카드",
+   "d": "카드 결제망",
+   "g": "fin",
+   "nm": "Mastercard",
+   "de": "Card payment network"
+  },
+  "JPM": {
+   "ko": "JP모건",
+   "d": "은행",
+   "nm": "JPMorgan Chase",
+   "de": "Banking"
+  },
+  "WFC": {
+   "ko": "웰스파고",
+   "d": "은행",
+   "nm": "Wells Fargo",
+   "de": "Banking"
+  },
+  "C": {
+   "ko": "씨티그룹",
+   "d": "은행",
+   "nm": "Citigroup",
+   "de": "Banking"
+  },
+  "GS": {
+   "ko": "골드만삭스",
+   "d": "투자은행",
+   "nm": "Goldman Sachs",
+   "de": "Investment banking"
+  },
+  "MS": {
+   "ko": "모건스탠리",
+   "d": "투자은행",
+   "nm": "Morgan Stanley",
+   "de": "Investment banking"
+  },
+  "SCHW": {
+   "ko": "찰스 슈왑",
+   "d": "증권",
+   "nm": "Charles Schwab",
+   "de": "Brokerage"
+  },
+  "BLK": {
+   "ko": "블랙록",
+   "d": "자산운용",
+   "nm": "BlackRock",
+   "de": "Asset management"
+  },
+  "BRK-B": {
+   "ko": "버크셔 해서웨이",
+   "d": "투자회사",
+   "g": "fin",
+   "id": "brk",
+   "nm": "Berkshire Hathaway",
+   "de": "Conglomerate"
+  },
+  "BRK-A": {
+   "ko": "버크셔 해서웨이",
+   "d": "투자회사",
+   "g": "fin",
+   "id": "brk",
+   "nm": "Berkshire Hathaway",
+   "de": "Conglomerate"
+  },
+  "SPGI": {
+   "ko": "S&P 글로벌",
+   "d": "신용평가·지수",
+   "g": "fin",
+   "nm": "S&P Global",
+   "de": "Credit ratings & indexes"
+  },
+  "UNH": {
+   "ko": "유나이티드헬스",
+   "d": "건강보험",
+   "nm": "UnitedHealth",
+   "de": "Health insurance"
+  },
+  "LLY": {
+   "ko": "일라이 릴리",
+   "d": "제약(비만약)",
+   "nm": "Eli Lilly",
+   "de": "Pharma (obesity drugs)"
+  },
+  "JNJ": {
+   "ko": "존슨앤드존슨",
+   "d": "제약·의료기기",
+   "nm": "Johnson & Johnson",
+   "de": "Pharma & medical devices"
+  },
+  "ABBV": {
+   "ko": "애브비",
+   "d": "제약",
+   "nm": "AbbVie",
+   "de": "Pharmaceuticals"
+  },
+  "MRK": {
+   "ko": "머크",
+   "d": "제약",
+   "nm": "Merck",
+   "de": "Pharmaceuticals"
+  },
+  "PFE": {
+   "ko": "화이자",
+   "d": "제약",
+   "nm": "Pfizer",
+   "de": "Pharmaceuticals"
+  },
+  "NVO": {
+   "ko": "노보 노디스크",
+   "d": "제약(비만약)",
+   "nm": "Novo Nordisk",
+   "de": "Pharma (obesity drugs)"
+  },
+  "TMO": {
+   "ko": "써모피셔",
+   "d": "실험 장비",
+   "g": "health",
+   "nm": "Thermo Fisher",
+   "de": "Lab equipment"
+  },
+  "ABT": {
+   "ko": "애보트",
+   "d": "의료기기",
+   "nm": "Abbott",
+   "de": "Medical devices"
+  },
+  "ISRG": {
+   "ko": "인튜이티브 서지컬",
+   "d": "수술 로봇",
+   "nm": "Intuitive Surgical",
+   "de": "Surgical robots"
+  },
+  "AMGN": {
+   "ko": "암젠",
+   "d": "바이오",
+   "nm": "Amgen",
+   "de": "Biotech"
+  },
+  "GILD": {
+   "ko": "길리어드",
+   "d": "바이오",
+   "nm": "Gilead",
+   "de": "Biotech"
+  },
+  "VRTX": {
+   "ko": "버텍스",
+   "d": "바이오",
+   "nm": "Vertex",
+   "de": "Biotech"
+  },
+  "CVS": {
+   "ko": "CVS 헬스",
+   "d": "약국·보험",
+   "g": "health",
+   "nm": "CVS Health",
+   "de": "Pharmacy & insurance"
+  },
+  "XOM": {
+   "ko": "엑슨모빌",
+   "d": "석유 메이저",
+   "nm": "ExxonMobil",
+   "de": "Oil major"
+  },
+  "COP": {
+   "ko": "코노코필립스",
+   "d": "석유·가스 생산",
+   "nm": "ConocoPhillips",
+   "de": "Oil & gas production"
+  },
+  "WMT": {
+   "ko": "월마트",
+   "d": "대형마트",
+   "nm": "Walmart",
+   "de": "Big-box retail"
+  },
+  "COST": {
+   "ko": "코스트코",
+   "d": "창고형 마트",
+   "nm": "Costco",
+   "de": "Warehouse clubs"
+  },
+  "PG": {
+   "ko": "P&G",
+   "d": "생활용품",
+   "nm": "Procter & Gamble",
+   "de": "Household products"
+  },
+  "PEP": {
+   "ko": "펩시코",
+   "d": "음료·과자",
+   "nm": "PepsiCo",
+   "de": "Drinks & snacks"
+  },
+  "MCD": {
+   "ko": "맥도날드",
+   "d": "패스트푸드",
+   "nm": "McDonald's",
+   "de": "Fast food"
+  },
+  "SBUX": {
+   "ko": "스타벅스",
+   "d": "커피",
+   "nm": "Starbucks",
+   "de": "Coffee"
+  },
+  "NKE": {
+   "ko": "나이키",
+   "d": "스포츠 의류",
+   "nm": "Nike",
+   "de": "Sportswear"
+  },
+  "HD": {
+   "ko": "홈디포",
+   "d": "건축자재 소매",
+   "nm": "Home Depot",
+   "de": "Home improvement retail"
+  },
+  "LOW": {
+   "ko": "로우스",
+   "d": "건축자재 소매",
+   "nm": "Lowe's",
+   "de": "Home improvement retail"
+  },
+  "DIS": {
+   "ko": "디즈니",
+   "d": "엔터테인먼트",
+   "nm": "Disney",
+   "de": "Entertainment"
+  },
+  "CMCSA": {
+   "ko": "컴캐스트",
+   "d": "케이블·미디어",
+   "nm": "Comcast",
+   "de": "Cable & media"
+  },
+  "BKNG": {
+   "ko": "부킹홀딩스",
+   "d": "여행 예약",
+   "nm": "Booking Holdings",
+   "de": "Travel booking"
+  },
+  "ABNB": {
+   "ko": "에어비앤비",
+   "d": "숙박 공유",
+   "nm": "Airbnb",
+   "de": "Home rentals"
+  },
+  "CMG": {
+   "ko": "치폴레",
+   "d": "멕시칸 패스트푸드",
+   "nm": "Chipotle",
+   "de": "Mexican fast food"
+  },
+  "HLT": {
+   "ko": "힐튼",
+   "d": "호텔",
+   "nm": "Hilton",
+   "de": "Hotels"
+  },
+  "MAR": {
+   "ko": "메리어트",
+   "d": "호텔",
+   "nm": "Marriott",
+   "de": "Hotels"
+  },
+  "BABA": {
+   "ko": "알리바바",
+   "d": "중국 온라인 쇼핑",
+   "nm": "Alibaba",
+   "de": "Chinese e-commerce"
+  },
+  "PDD": {
+   "ko": "PDD",
+   "d": "중국 온라인 쇼핑(테무)",
+   "g": "cons",
+   "nm": "PDD",
+   "de": "Chinese e-commerce (Temu)"
+  },
+  "JD": {
+   "ko": "징둥닷컴",
+   "d": "중국 온라인 쇼핑",
+   "nm": "JD.com",
+   "de": "Chinese e-commerce"
+  },
+  "BIDU": {
+   "ko": "바이두",
+   "d": "중국 검색·AI",
+   "g": "tech",
+   "nm": "Baidu",
+   "de": "Chinese search & AI"
+  },
+  "CPNG": {
+   "ko": "쿠팡",
+   "d": "한국 온라인 쇼핑",
+   "nm": "Coupang",
+   "de": "Korean e-commerce"
+  },
+  "SE": {
+   "ko": "씨 리미티드",
+   "d": "동남아 게임·쇼핑",
+   "nm": "Sea Ltd",
+   "de": "Southeast Asian games & shopping"
+  },
+  "MELI": {
+   "ko": "메르카도리브레",
+   "d": "중남미 온라인 쇼핑",
+   "nm": "MercadoLibre",
+   "de": "Latin American e-commerce"
+  },
+  "BA": {
+   "ko": "보잉",
+   "d": "항공기",
+   "nm": "Boeing",
+   "de": "Aircraft"
+  },
+  "CAT": {
+   "ko": "캐터필러",
+   "d": "건설 장비",
+   "nm": "Caterpillar",
+   "de": "Construction equipment"
+  },
+  "GE": {
+   "ko": "GE 에어로스페이스",
+   "d": "항공기 엔진",
+   "nm": "GE Aerospace",
+   "de": "Jet engines"
+  },
+  "LMT": {
+   "ko": "록히드마틴",
+   "d": "방산",
+   "nm": "Lockheed Martin",
+   "de": "Defense"
+  },
+  "RTX": {
+   "ko": "RTX",
+   "d": "방산·항공",
+   "nm": "RTX",
+   "de": "Defense & aerospace"
+  },
+  "HON": {
+   "ko": "하니웰",
+   "d": "산업 장비",
+   "nm": "Honeywell",
+   "de": "Industrial equipment"
+  },
+  "UNP": {
+   "ko": "유니언 퍼시픽",
+   "d": "철도",
+   "nm": "Union Pacific",
+   "de": "Railroad"
+  },
+  "UPS": {
+   "ko": "UPS",
+   "d": "택배",
+   "nm": "UPS",
+   "de": "Parcel delivery"
+  },
+  "FDX": {
+   "ko": "페덱스",
+   "d": "택배",
+   "nm": "FedEx",
+   "de": "Parcel delivery"
+  },
+  "DE": {
+   "ko": "디어",
+   "d": "농기계",
+   "nm": "Deere",
+   "de": "Farm equipment"
+  },
+  "T": {
+   "ko": "AT&T",
+   "d": "통신",
+   "nm": "AT&T",
+   "de": "Telecom"
+  },
+  "VZ": {
+   "ko": "버라이즌",
+   "d": "통신",
+   "nm": "Verizon",
+   "de": "Telecom"
+  },
+  "TMUS": {
+   "ko": "T모바일",
+   "d": "이동통신",
+   "nm": "T-Mobile",
+   "de": "Wireless carrier"
+  },
+  "NEE": {
+   "ko": "넥스트에라 에너지",
+   "d": "전력",
+   "nm": "NextEra Energy",
+   "de": "Electric utility"
+  },
+  "CEG": {
+   "ko": "컨스텔레이션 에너지",
+   "d": "원자력 발전",
+   "nm": "Constellation Energy",
+   "de": "Nuclear power"
+  },
+  "VST": {
+   "ko": "비스트라",
+   "d": "전력",
+   "nm": "Vistra",
+   "de": "Electric power"
+  },
+  "SPY": {
+   "ko": "S&P500 ETF (SPDR)",
+   "d": "ETF",
+   "g": "etc",
+   "nm": "SPDR S&P 500 ETF",
+   "de": "ETF"
+  },
+  "IVV": {
+   "ko": "S&P500 ETF (iShares)",
+   "d": "ETF",
+   "g": "etc",
+   "nm": "iShares Core S&P 500 ETF",
+   "de": "ETF"
+  },
+  "VOO": {
+   "ko": "S&P500 ETF (뱅가드)",
+   "d": "ETF",
+   "g": "etc",
+   "nm": "Vanguard S&P 500 ETF",
+   "de": "ETF"
+  },
+  "QQQ": {
+   "ko": "나스닥100 ETF (QQQ)",
+   "d": "ETF",
+   "g": "etc",
+   "nm": "Invesco QQQ (Nasdaq-100) ETF",
+   "de": "ETF"
+  },
+  "GLD": {
+   "ko": "금 ETF (SPDR)",
+   "d": "ETF",
+   "g": "etc",
+   "nm": "SPDR Gold ETF",
+   "de": "ETF"
+  },
+  "IEMG": {
+   "ko": "신흥국 ETF (iShares)",
+   "d": "ETF",
+   "g": "etc",
+   "nm": "iShares Core Emerging Markets ETF",
+   "de": "ETF"
+  },
+  "ROKU": {
+   "ko": "로쿠",
+   "d": "TV 스트리밍 플랫폼",
+   "g": "cons",
+   "nm": "Roku",
+   "de": "TV streaming platform"
+  },
+  "RBLX": {
+   "ko": "로블록스",
+   "d": "게임 플랫폼",
+   "nm": "Roblox",
+   "de": "Gaming platform"
+  },
+  "ZM": {
+   "ko": "줌",
+   "d": "화상회의",
+   "nm": "Zoom",
+   "de": "Video meetings"
+  },
+  "TEM": {
+   "ko": "템퍼스 AI",
+   "d": "AI 의료 데이터",
+   "g": "health",
+   "nm": "Tempus AI",
+   "de": "AI medical data"
+  },
+  "CRSP": {
+   "ko": "크리스퍼 테라퓨틱스",
+   "d": "유전자 편집",
+   "nm": "CRISPR Therapeutics",
+   "de": "Gene editing"
+  },
+  "BEAM": {
+   "ko": "빔 테라퓨틱스",
+   "d": "유전자 편집",
+   "nm": "Beam Therapeutics",
+   "de": "Gene editing"
+  },
+  "TWST": {
+   "ko": "트위스트 바이오사이언스",
+   "d": "합성 DNA",
+   "g": "health",
+   "nm": "Twist Bioscience",
+   "de": "Synthetic DNA"
+  },
+  "PATH": {
+   "ko": "유아이패스",
+   "d": "업무 자동화 소프트웨어",
+   "nm": "UiPath",
+   "de": "Automation software"
+  },
+  "DKNG": {
+   "ko": "드래프트킹스",
+   "d": "스포츠 베팅",
+   "nm": "DraftKings",
+   "de": "Sports betting"
+  },
+  "TOST": {
+   "ko": "토스트",
+   "d": "식당 결제",
+   "nm": "Toast",
+   "de": "Restaurant payments"
+  },
+  "CRCL": {
+   "ko": "서클",
+   "d": "스테이블코인(USDC)",
+   "g": "fin",
+   "nm": "Circle",
+   "de": "Stablecoin (USDC)"
+  },
+  "HHH": {
+   "ko": "하워드 휴즈",
+   "d": "부동산 개발",
+   "g": "etc",
+   "nm": "Howard Hughes",
+   "de": "Real estate development"
+  },
+  "QSR": {
+   "ko": "레스토랑 브랜즈",
+   "d": "버거킹·팀홀튼",
+   "nm": "Restaurant Brands",
+   "de": "Burger King & Tim Hortons"
+  },
+  "CP": {
+   "ko": "캐나다 퍼시픽",
+   "d": "철도",
+   "nm": "Canadian Pacific Kansas City",
+   "de": "Railroad"
+  },
+  "FNMA": {
+   "ko": "패니메이",
+   "d": "주택담보 보증",
+   "g": "fin",
+   "nm": "Fannie Mae",
+   "de": "Mortgage guarantees"
+  },
+  "FMCC": {
+   "ko": "프레디맥",
+   "d": "주택담보 보증",
+   "g": "fin",
+   "nm": "Freddie Mac",
+   "de": "Mortgage guarantees"
+  },
+  "MCO": {
+   "ko": "무디스",
+   "d": "신용평가",
+   "g": "fin",
+   "nm": "Moody's",
+   "de": "Credit ratings"
+  },
+  "BN": {
+   "ko": "브룩필드",
+   "d": "대체투자 운용사",
+   "g": "fin",
+   "nm": "Brookfield",
+   "de": "Alternative asset manager"
+  },
+  "PS": {
+   "ko": "퍼싱 스퀘어 Inc.",
+   "d": "공시 회사와 같은 회사의 상장 주식",
+   "g": "fin",
+   "nm": "Pershing Square Inc.",
+   "de": "Listed shares of the filer's own company"
+  },
+  "SPCX": {
+   "ko": "스페이스X",
+   "d": "로켓·스타링크",
+   "g": "tech",
+   "nm": "SpaceX",
+   "de": "Rockets & Starlink"
+  },
+  "ICE": {
+   "ko": "인터컨티넨탈 익스체인지",
+   "d": "거래소(뉴욕증권거래소)",
+   "nm": "Intercontinental Exchange",
+   "de": "Exchanges (NYSE)"
+  },
+  "ALC": {
+   "ko": "알콘",
+   "d": "안과 의료기기",
+   "g": "health",
+   "nm": "Alcon",
+   "de": "Eye-care devices"
+  },
+  "NTRA": {
+   "ko": "나테라",
+   "d": "유전자 검사",
+   "g": "health",
+   "nm": "Natera",
+   "de": "Genetic testing"
+  },
+  "STX": {
+   "ko": "씨게이트",
+   "d": "저장장치",
+   "nm": "Seagate",
+   "de": "Storage devices"
+  },
+  "WDC": {
+   "ko": "웨스턴디지털",
+   "d": "저장장치",
+   "nm": "Western Digital",
+   "de": "Storage devices"
+  },
+  "ELV": {
+   "ko": "엘레반스 헬스",
+   "d": "건강보험",
+   "g": "health",
+   "nm": "Elevance Health",
+   "de": "Health insurance"
+  },
+  "EWY": {
+   "ko": "한국 ETF (iShares MSCI)",
+   "d": "ETF",
+   "g": "etc",
+   "nm": "iShares MSCI South Korea ETF",
+   "de": "ETF"
+  },
+  "EWZ": {
+   "ko": "브라질 ETF (iShares MSCI)",
+   "d": "ETF",
+   "g": "etc",
+   "nm": "iShares MSCI Brazil ETF",
+   "de": "ETF"
+  },
+  "EWJ": {
+   "ko": "일본 ETF (iShares MSCI)",
+   "d": "ETF",
+   "g": "etc",
+   "nm": "iShares MSCI Japan ETF",
+   "de": "ETF"
+  },
+  "FXI": {
+   "ko": "중국 대형주 ETF (iShares)",
+   "d": "ETF",
+   "g": "etc",
+   "nm": "iShares China Large-Cap ETF",
+   "de": "ETF"
+  },
+  "VWO": {
+   "ko": "신흥국 ETF (뱅가드)",
+   "d": "ETF",
+   "g": "etc",
+   "nm": "Vanguard Emerging Markets ETF",
+   "de": "ETF"
+  },
+  "ARKK": {
+   "ko": "ARK 이노베이션 ETF",
+   "d": "ETF",
+   "g": "etc",
+   "nm": "ARK Innovation ETF",
+   "de": "ETF"
+  },
+  "ARKB": {
+   "ko": "ARK 비트코인 ETF",
+   "d": "ETF",
+   "g": "etc",
+   "nm": "ARK 21Shares Bitcoin ETF",
+   "de": "ETF"
+  },
+  "IBIT": {
+   "ko": "비트코인 ETF (iShares)",
+   "d": "ETF",
+   "g": "etc",
+   "nm": "iShares Bitcoin Trust",
+   "de": "ETF"
+  },
+  "FOX": {
+   "ko": "폭스",
+   "d": "방송",
+   "nm": "Fox",
+   "de": "Broadcasting"
+  },
+  "FOXA": {
+   "ko": "폭스",
+   "d": "방송",
+   "id": "fox",
+   "nm": "Fox",
+   "de": "Broadcasting"
+  },
+  "WBD": {
+   "ko": "워너브라더스 디스커버리",
+   "d": "영화·방송",
+   "g": "cons",
+   "nm": "Warner Bros. Discovery",
+   "de": "Film & TV"
+  },
+  "EA": {
+   "ko": "일렉트로닉 아츠",
+   "d": "게임",
+   "g": "tech",
+   "nm": "Electronic Arts",
+   "de": "Video games"
+  },
+  "TEVA": {
+   "ko": "테바",
+   "d": "복제약",
+   "g": "health",
+   "nm": "Teva",
+   "de": "Generic drugs"
+  },
+  "TEVAN": {
+   "ko": "테바",
+   "d": "복제약",
+   "g": "health",
+   "id": "teva",
+   "nm": "Teva",
+   "de": "Generic drugs"
+  },
+  "NU": {
+   "ko": "누 홀딩스",
+   "d": "브라질 디지털 은행",
+   "g": "fin",
+   "nm": "Nu Holdings",
+   "de": "Brazilian digital bank"
+  },
+  "GRMN": {
+   "ko": "가민",
+   "d": "웨어러블·GPS 기기",
+   "g": "tech",
+   "nm": "Garmin",
+   "de": "Wearables & GPS"
+  },
+  "SKHY": {
+   "ko": "SK하이닉스",
+   "d": "메모리 반도체·미국 ADR",
+   "g": "tech",
+   "nm": "SK Hynix",
+   "de": "Memory chips (US ADR)"
+  },
+  "KB": {
+   "ko": "KB금융",
+   "d": "금융지주·미국 ADR",
+   "g": "fin",
+   "nm": "KB Financial",
+   "de": "Financial holding co. (US ADR)"
+  },
+  "SHG": {
+   "ko": "신한지주",
+   "d": "금융지주·미국 ADR",
+   "g": "fin",
+   "nm": "Shinhan Financial",
+   "de": "Financial holding co. (US ADR)"
+  },
+  "KEP": {
+   "ko": "한국전력",
+   "d": "전력·미국 ADR",
+   "g": "energy",
+   "nm": "KEPCO",
+   "de": "Electric utility (US ADR)"
+  },
+  "PKX": {
+   "ko": "포스코홀딩스",
+   "d": "철강·2차전지 소재·미국 ADR",
+   "g": "indus",
+   "nm": "POSCO Holdings",
+   "de": "Steel & battery materials (US ADR)"
+  },
+  "LPL": {
+   "ko": "LG디스플레이",
+   "d": "디스플레이·미국 ADR",
+   "g": "tech",
+   "nm": "LG Display",
+   "de": "Displays (US ADR)"
+  },
+  "FLKR": {
+   "ko": "한국 ETF (프랭클린)",
+   "d": "ETF",
+   "g": "etc",
+   "nm": "Franklin FTSE South Korea ETF",
+   "de": "ETF"
+  },
+  "MKOR": {
+   "ko": "한국 액티브 ETF (매튜스)",
+   "d": "ETF",
+   "g": "etc",
+   "nm": "Matthews Korea Active ETF",
+   "de": "ETF"
+  }
+ }
+}
