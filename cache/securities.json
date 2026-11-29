@@ -1314,6 +1314,18 @@
 "st": "Common Stock",
 "sic": "3842"
 },
+"02079K404": {
+"t": "GOOGL6.2505-15-29A",
+"n": "ALPHABET INC",
+"st": "Preferred Stock",
+"sic": ""
+},
+"02079K602": {
+"t": "GOOGL6.2505-15-29B",
+"n": "ALPHABET INC",
+"st": "Preferred Stock",
+"sic": ""
+},
 "02080L102": {
 "t": "TKNO",
 "n": "ALPHA TEKNOVA INC",
@@ -7265,6 +7277,12 @@
 "st": "Common Stock",
 "sic": "6199"
 },
+"21874A114": {
+"t": "CORZW",
+"n": "CORE SCIENTIFIC INC - 27",
+"st": "Warrant",
+"sic": "6199"
+},
 "21874C102": {
 "t": "CNM",
 "n": "CORE & MAIN INC-CLASS A",
@@ -9002,6 +9020,12 @@
 "n": "EIKON THERAPEUTICS INC",
 "st": "Common Stock",
 "sic": "2836"
+},
+"28256A109": {
+"t": "ENRD",
+"n": "EINRIDE AB - ADR",
+"st": "Depositary Receipt",
+"sic": "7373"
 },
 "282914100": {
 "t": "EGHT",
@@ -11250,6 +11274,12 @@
 "t": "FLYX",
 "n": "FLYEXCLUSIVE INC",
 "st": "Common Stock",
+"sic": "4522"
+},
+"343928115": {
+"t": "FLYX-WS",
+"n": "EG ACQUISITION CORP-A -CW28",
+"st": "Warrant",
 "sic": "4522"
 },
 "344057302": {
@@ -13549,6 +13579,12 @@
 "n": "HESAI GROUP",
 "st": "Depositary Receipt",
 "sic": "3569"
+},
+"42806J148": {
+"t": "HTZWW",
+"n": "HERTZ GLOBAL HLDGS INC -CW51",
+"st": "Warrant",
+"sic": "7510"
 },
 "42806J700": {
 "t": "HTZ",
@@ -33724,6 +33760,13 @@
 "x": 1,
 "sic": "6199"
 },
+"G1828S109": {
+"t": "CEPV",
+"n": "CANTOR EQUITY PARTNERS-CL A",
+"st": "Common Stock",
+"x": 1,
+"sic": "6770"
+},
 "G1890L107": {
 "t": "CPRI",
 "n": "CAPRI HOLDINGS LTD",
@@ -33954,6 +33997,13 @@
 "x": 1,
 "sic": "3430"
 },
+"G3303U112": {
+"t": "AAC-U",
+"n": "ARES ACQUISITION CORP III",
+"st": "Unit",
+"x": 1,
+"sic": "6770"
+},
 "G3314M109": {
 "t": "XPRO",
 "n": "EXPRO LTD",
@@ -33981,6 +34031,13 @@
 "st": "Common Stock",
 "x": 1,
 "sic": "6331"
+},
+"G3421J106": {
+"t": "FERG1GBX",
+"n": "FERGUSON PLC",
+"st": "Common Stock",
+"x": 1,
+"sic": ""
 },
 "G35947202": {
 "t": "FLNG",

@@ -155,5 +155,103 @@
   "manager_en": "Larry Fink (CEO)",
   "who_en": "The world’s largest asset manager. Much of it is index funds such as iShares ETFs, so trades mostly reflect client flows, not the CEO’s picks.",
   "note_en": "After a 2024 holding-company reorganization, the filer is the new BlackRock, Inc."
+ },
+ {
+  "id": "soros",
+  "cik": "0001029160",
+  "name": "소로스 펀드",
+  "short": "소로스",
+  "manager": "조지 소로스",
+  "who": "조지 소로스 가문의 돈을 굴리는 회사예요. 소로스는 1992년 영국 파운드화에 공매도로 크게 걸어 유명해졌어요.",
+  "name_en": "Soros Fund Management",
+  "short_en": "Soros",
+  "manager_en": "George Soros",
+  "who_en": "The firm that manages the Soros family’s money. George Soros became famous for his 1992 bet against the British pound."
+ },
+ {
+  "id": "icahn",
+  "cik": "0000921669",
+  "name": "칼 아이칸",
+  "short": "아이칸",
+  "manager": "칼 아이칸",
+  "who": "행동주의 투자의 원조 칼 아이칸이에요. 지분을 사서 경영진에게 변화를 요구하는 걸로 유명해요.",
+  "name_en": "Carl Icahn",
+  "short_en": "Icahn",
+  "manager_en": "Carl Icahn",
+  "who_en": "Carl Icahn, a pioneer of activist investing, known for buying stakes and pushing management to change."
+ },
+ {
+  "id": "tiger",
+  "cik": "0001167483",
+  "name": "타이거 글로벌",
+  "short": "타이거 글로벌",
+  "manager": "체이스 콜먼",
+  "who": "체이스 콜먼의 헤지펀드예요. 전설적인 투자자 줄리언 로버트슨의 제자들이 세운 \"타이거 컵\" 중 하나로, 기술 성장주에 크게 걸어요.",
+  "name_en": "Tiger Global",
+  "short_en": "Tiger Global",
+  "manager_en": "Chase Coleman",
+  "who_en": "Chase Coleman’s hedge fund, one of the “Tiger cubs” founded by protégés of Julian Robertson, with big bets on tech growth stocks."
+ },
+ {
+  "id": "thirdpoint",
+  "cik": "0001040273",
+  "name": "서드 포인트",
+  "short": "서드 포인트",
+  "manager": "댄 롭",
+  "who": "댄 롭의 헤지펀드예요. 경영진에게 공개 편지를 보내 변화를 요구하는 행동주의로 유명해요.",
+  "name_en": "Third Point",
+  "short_en": "Third Point",
+  "manager_en": "Dan Loeb",
+  "who_en": "Dan Loeb’s hedge fund, known for activist campaigns and pointed public letters to management."
+ },
+ {
+  "id": "coatue",
+  "cik": "0001135730",
+  "name": "코투",
+  "short": "코투",
+  "manager": "필립 라퐁",
+  "who": "필립 라퐁의 헤지펀드예요. 역시 \"타이거 컵\" 중 하나로, 기술주 투자로 유명해요.",
+  "name_en": "Coatue",
+  "short_en": "Coatue",
+  "manager_en": "Philippe Laffont",
+  "who_en": "Philippe Laffont’s hedge fund, another “Tiger cub”, known for technology investing."
+ },
+ {
+  "id": "lonepine",
+  "cik": "0001061165",
+  "name": "론 파인",
+  "short": "론 파인",
+  "manager": "스티븐 맨델(창업자)",
+  "who": "스티븐 맨델이 세운 헤지펀드예요. \"타이거 컵\" 중 하나로, 성장주 위주로 투자해요.",
+  "name_en": "Lone Pine Capital",
+  "short_en": "Lone Pine",
+  "manager_en": "Stephen Mandel (founder)",
+  "who_en": "The hedge fund founded by Stephen Mandel, another “Tiger cub”, focused on growth stocks."
+ },
+ {
+  "id": "elliott",
+  "cik": "0001791786",
+  "name": "엘리엇",
+  "short": "엘리엇",
+  "manager": "폴 싱어(창업자)",
+  "who": "폴 싱어가 세운 세계 최대급 행동주의 헤지펀드예요. 2015년 삼성물산 합병에 반대해서 한국에서도 유명해요.",
+  "name_en": "Elliott",
+  "short_en": "Elliott",
+  "manager_en": "Paul Singer (founder)",
+  "who_en": "One of the largest activist hedge funds, founded by Paul Singer. Known in Korea for opposing the 2015 Samsung C&T merger.",
+  "note": "엘리엇은 2020년부터 Elliott Management Corp 대신 Elliott Investment Management L.P. 이름으로 13F를 내요.",
+  "note_en": "Since 2020 Elliott has filed its 13F as Elliott Investment Management L.P. instead of Elliott Management Corp."
+ },
+ {
+  "id": "trian",
+  "cik": "0001345471",
+  "name": "트라이언",
+  "short": "트라이언",
+  "manager": "넬슨 펠츠",
+  "who": "넬슨 펠츠의 행동주의 펀드예요. P&G, 디즈니 같은 대기업과 이사회 자리를 두고 싸운 걸로 유명해요.",
+  "name_en": "Trian Fund Management",
+  "short_en": "Trian",
+  "manager_en": "Nelson Peltz",
+  "who_en": "Nelson Peltz’s activist fund, known for board fights with giants such as P&G and Disney."
  }
 ]

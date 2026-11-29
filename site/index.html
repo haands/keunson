@@ -410,6 +410,7 @@ $('th').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)re
   ['새로 생기거나 빠진 종목은 매매가 아닐 수도 있어요','빠진 종목은 다 팔았거나 인수·합병으로 상장폐지된 경우예요. 새 종목도 새로 샀거나, 상장·분사로 새로 생긴 주식일 수 있어요. 13F만으로는 둘을 구분할 수 없어요.'],
   ['매매 금액은 추정치예요',`주식 수 변화에 ${day(D.period)} 주가를 곱해서 계산했어요. 실제로 거래한 가격은 공개되지 않아요.`],
   ['누가 골랐는지는 안 나와요','13F에는 회사 단위로만 나오고, 어떤 운용역이 골랐는지는 나오지 않아요.'],
+  ['산 주식만 보이고, 반대로 건 건 안 보여요','공매도와 대부분의 옵션은 13F에 안 나와요. 헤지펀드는 이걸 많이 써서, 어떤 종목을 들고 있어도 다른 데서 반대로 걸어뒀을 수 있어요.'],
   ['업종은 이 사이트가 나눈 거예요','공시에는 업종이 없어서 SEC에 등록된 업종 코드로 자동 분류하고, 유명한 회사는 직접 손봤어요. 같은 회사의 여러 주식(예: 알파벳 A와 C)은 합쳤어요.'],
   ['투자 권유가 아니에요','공개된 공시를 보기 쉽게 정리한 정보일 뿐이에요. 종목을 사거나 팔라는 뜻이 아니에요.']]
  :[['This data arrives late',`Holdings are as of ${day(D.period)} and were made public on ${day(D.filed)}. The investor may have traded since.`],
@@ -417,6 +418,7 @@ $('th').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)re
   ['New and exited positions aren’t always trades','An exit can be a sale or an acquisition that delisted the stock. A new position can be a purchase, an IPO or a spin-off. A 13F can’t tell them apart.'],
   ['Trade amounts are estimates',`They multiply the change in shares by the ${day(D.period)} price. Actual trade prices aren’t disclosed.`],
   ['It doesn’t show who picked what','13Fs report at the firm level, not by portfolio manager.'],
+  ['Only long stock positions show','Short sales and most options are not in 13Fs. Hedge funds use them a lot, so a stock they hold may be hedged by a bet the other way elsewhere.'],
   ['Sectors are this site’s grouping','Filings have no sectors, so stocks are grouped automatically by their SEC industry code, with well-known names adjusted by hand. Share classes of one company (such as Alphabet A and C) are combined.'],
   ['Not investment advice','This is public filing data made easier to read. It is not a recommendation to buy or sell anything.']];
  if(note)N.push([K?SH+'에 대해':'About '+SH,note]);

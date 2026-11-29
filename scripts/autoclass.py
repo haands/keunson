@@ -112,7 +112,8 @@ SUFFIX = re.compile(r"\s+(INC|CORP|CORPORATION|CO|COMPANY|LTD|LIMITED|PLC|LP|L P
 
 def clean_name(name):
     # "NU HOLDINGS LTD/CAYMAN ISLANDS" → 슬래시 뒤 제거. 단 "M/I HOMES"처럼 이름 자체에 든 슬래시는 둔다
-    n = re.sub(r"(?<=[A-Za-z0-9.]{3})\s*/.*$", "", name or "")
+    n = re.sub(r"\s*/THE$", "", name or "", flags=re.I)  # "WENDY'S CO/THE"
+    n = re.sub(r"(?<=[A-Za-z0-9.]{3})\s*/.*$", "", n)
     n = re.sub(r"[-\s]+(CL[\s-]?[A-Z]|CLASS[\s-]?[A-Z]|SP(ON)?(\s?ADR)?|ADR|REG|ORD)\b.*$", "", n, flags=re.I)  # "-CL A", "INC - CLASS A"
     n = re.sub(r"\s+-\s*([A-Z]{1,2})?$", "", n)  # "NUTANIX INC - A", 끝에 남은 "-"
     n = re.sub(r"[.,]", " ", n).strip()
