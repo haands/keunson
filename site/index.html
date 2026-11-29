@@ -220,7 +220,9 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // 주소 뒤 #berkshire 처럼 투자자 id. 언어는 기본 영어, 고른 언어는 이 브라우저에 기억
 const ID=/^[a-z0-9-]+$/.test(location.hash.slice(1))?location.hash.slice(1):'berkshire';
-let L='en';try{const s=localStorage.getItem('lang');if(s==='ko'||s==='en')L=s}catch(e){}
+// 처음 온 사람은 브라우저 언어를 따른다 (한국어면 한국어, 아니면 영어). 버튼으로 고른 언어가 있으면 그걸 쓴다
+let L=/^ko\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||'')?'ko':'en';
+try{const s=localStorage.getItem('lang');if(s==='ko'||s==='en')L=s}catch(e){}
 const K=L==='ko',root=document.documentElement;root.lang=L;root.dataset.lang=L;
 // 검색 결과에서 다른 투자자로 넘어왔으면 그 종목으로 이동할 예정이라, 브라우저의 스크롤 위치 복원을 끈다
 let GO=null;try{GO=sessionStorage.getItem('goto');sessionStorage.removeItem('goto')}catch(e){}
