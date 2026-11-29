@@ -29,7 +29,7 @@ jobs:
 
       - name: SEC에서 공시 받기
         env:
-          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}       # 이메일이 실행 기록에 보이지 않게 Secret으로
           OPENFIGI_API_KEY: ${{ secrets.OPENFIGI_API_KEY }}   # 없어도 됨 (있으면 새 종목 찾기가 빨라짐)
         run: python scripts/fetch_13f.py
 

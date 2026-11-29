@@ -60,9 +60,10 @@ GitHub가 매일 아침 SEC를 확인하고, 새 공시가 올라오면 데이�
 
 4. **SEC에 보낼 연락처 넣기**
    - SEC는 자료를 받아가는 프로그램에 연락처를 요구해요. 안 넣으면 막힐 수 있어요
-   - Settings → Secrets and variables → Actions → **Variables** 탭 → New repository variable
+   - Settings → Secrets and variables → Actions → **Secrets** 탭 → New repository secret
    - Name: `SEC_USER_AGENT`
    - Value: `keunson-portfolio 본인이메일@주소.com` 처럼 사이트 이름과 이메일
+   - Variables가 아니라 **Secrets**에 넣어요. 공개 저장소는 자동 실행 기록을 누구나 볼 수 있는데, Secret은 기록에 `***`로 가려져요
 
 5. **처음 실행하기**
    - Actions 탭 → 왼쪽 **13F 공시 업데이트** → Run workflow
