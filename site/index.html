@@ -63,6 +63,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Geist","IBM 
 .fclose:focus-visible,.goto:focus-visible,.frow a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .frow{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 4.4em 7em 6em;gap:4px 12px;align-items:center;padding:8px 6px;border-bottom:1px solid var(--line)}
 .frow.me{background:color-mix(in srgb,var(--c) 14%,transparent)}
+.fsub{margin:16px 0 0;padding:0 6px 6px;font-size:14px;font-weight:600;color:var(--ink2);border-bottom:1px solid var(--line)}
 .frow a{font-weight:600;text-decoration:none}
 .frow a:hover{text-decoration:underline}
 .frow .v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:14px;color:var(--ink2)}
@@ -435,17 +436,21 @@ $('th').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)re
    if(s>=0){out.push([s,c]);if(out.length>=300)break}}
   return out.sort((a,b)=>a[0]-b[0]).slice(0,8).map(x=>x[1])}; // 같은 점수면 보유 금액이 큰 종목이 먼저 (파일이 그 순서)
  const holders=c=>c[7].filter(h=>h[1]>0);
- const showSug=()=>{sug.innerHTML=SD.err?`<li class="none">${K?'검색 데이터를 불러오지 못했어요':'Couldn’t load search data'}</li>`:hits.length?hits.map((c,i)=>{const n=holders(c).length;
-   return `<li role="option" id="o${i}" data-i="${i}" aria-selected="${i===cur}"><b>${esc(cN(c))}</b><small>${esc(c[3])}</small><span>${esc(cD(c)||gname(c[6]))}, ${K?`큰손 ${n}곳 보유`:`held by ${n} investor${n===1?'':'s'}`}</span></li>`}).join(''):`<li class="none">${K?'찾는 종목이 없어요':'No matching stocks'}</li>`;
+ const soldOut=c=>c[7].filter(h=>h[1]===0).sort((a,b)=>b[2]-a[2]); // 이번 분기에 전부 정리한 곳 (직전 분기 금액 큰 순)
+ const showSug=()=>{sug.innerHTML=SD.err?`<li class="none">${K?'검색 데이터를 불러오지 못했어요':'Couldn’t load search data'}</li>`:hits.length?hits.map((c,i)=>{const n=holders(c).length,g=soldOut(c).length;
+   return `<li role="option" id="o${i}" data-i="${i}" aria-selected="${i===cur}"><b>${esc(cN(c))}</b><small>${esc(c[3])}</small><span>${esc(cD(c)||gname(c[6]))}, ${K?`큰손 ${n}곳 보유${g?`, ${g}곳 전부 정리`:''}`:`held by ${n} investor${n===1?'':'s'}${g?`, ${g} sold out`:''}`}</span></li>`}).join(''):`<li class="none">${K?'찾는 종목이 없어요':'No matching stocks'}</li>`;
   sug.hidden=false;qEl.setAttribute('aria-expanded','true');if(cur>=0){qEl.setAttribute('aria-activedescendant','o'+cur);$('o'+cur)?.scrollIntoView({block:'nearest'})}else qEl.removeAttribute('aria-activedescendant')};
  const hideSug=()=>{sug.hidden=true;qEl.setAttribute('aria-expanded','false');qEl.removeAttribute('aria-activedescendant')};
  const chg=h=>chipOf(h[3]==='N'||h[3]==='X'?null:h[3],h[3]==='N',h[3]==='X');
- const pick=c=>{hideSug();qEl.value=cN(c);const hs=holders(c),gone=c[7].filter(h=>h[1]===0),wm=Math.max(...hs.map(h=>h[1]),1e-6),mine=hs.some(h=>SD.inv[h[0]]===ID);
-  const lead=K?(hs.length?`큰손 ${IX.length}곳 중 <b>${hs.length}곳</b>이 갖고 있어요.`:'지금 이 종목을 가진 큰손은 없어요.'):(hs.length?`Held by <b>${hs.length} of ${IX.length}</b> investors.`:'None of the investors hold it now.');
+ const pick=c=>{hideSug();qEl.value=cN(c);const hs=holders(c),gone=soldOut(c),wm=Math.max(...hs.map(h=>h[1]),1e-6),mine=hs.some(h=>SD.inv[h[0]]===ID);
+  const lead=K?(hs.length?`큰손 ${IX.length}곳 중 <b>${hs.length}곳</b>이 갖고 있어요.`:'지금 이 종목을 가진 큰손은 없어요.')+(gone.length?` <b>${gone.length}곳</b>은 이번 분기에 전부 정리했어요.`:'')
+   :(hs.length?`Held by <b>${hs.length} of ${IX.length}</b> investors.`:'None of the investors hold it now.')+(gone.length?` <b>${gone.length}</b> sold out this quarter.`:'');
   const how=K?'비중은 그 투자자 포트폴리오에서 차지하는 몫이고, 오른쪽은 직전 분기 대비 주식 수 변화예요.':'Weight is its share of each investor’s portfolio; the right column is the change in share count from last quarter.';
   found.innerHTML=`<div class="fh"><div><h2>${esc(cN(c))}${c[3]?`<small>${esc(c[3])}</small>`:''}</h2><p class="sub">${lead} ${esc(cD(c)||gname(c[6]))}. ${how}</p></div><button class="fclose" type="button">${K?'닫기':'Close'}</button></div>`+
    hs.map(h=>`<div class="frow${SD.inv[h[0]]===ID?' me':''}" style="--c:var(--g-${esc(c[6])})"><a href="#${esc(SD.inv[h[0]])}" data-go="${esc(c[0])}">${esc(iname(h[0]))}</a><div class="trk"><i style="width:${h[1]/wm*100}%"></i></div><span class="pc">${pc(h[1])}</span><span class="v">${money(h[2])}</span>${chg(h)}</div>`).join('')+
-   (gone.length?`<p class="sub" style="margin:10px 0 0">${K?'이번 분기에 빠진 곳':'Exited this quarter'}: ${gone.map(h=>esc(iname(h[0]))).join(', ')}</p>`:'')+
+   // 전부 정리한 곳도 같은 표 형식으로 (비중 없음, 금액은 직전 분기 기준)
+   (gone.length?`<p class="fsub">${K?'이번 분기에 전부 정리한 곳 (전량 매도 또는 상장폐지)':'Sold out this quarter (full sale or delisting)'}</p>`+
+    gone.map(h=>`<div class="frow" style="--c:var(--g-${esc(c[6])})"><a href="#${esc(SD.inv[h[0]])}">${esc(iname(h[0]))}</a><div class="trk"></div><span class="pc">—</span><span class="v">${K?'직전 분기 '+money(h[2]):'was '+money(h[2])}</span>${chg(h)}</div>`).join(''):'')+
    (mine?`<button class="goto" type="button" data-id="${esc(c[0])}">${K?esc(SH)+' 목록에서 보기':'See it in '+esc(SH)+'’s list'}</button>`:'');
   found.hidden=false;found.scrollIntoView({block:'nearest'})};
  qEl.addEventListener('focus',loadS,{once:true});
