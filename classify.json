@@ -1650,6 +1650,13 @@
    "g": "tech",
    "nm": "Cohu",
    "de": "Chip test equipment"
+  },
+  "SNDK": {
+   "ko": "샌디스크",
+   "d": "낸드 메모리·저장장치",
+   "g": "tech",
+   "nm": "Sandisk",
+   "de": "NAND flash & storage"
   }
  }
 }

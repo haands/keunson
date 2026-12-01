@@ -285,14 +285,14 @@ if(GO&&'scrollRestoration' in history)history.scrollRestoration='manual';
 
 // 고정 문구
 const T=K?{brand:'큰손 포트폴리오',brandSub:'투자 대가들의 13F 공시를 쉽게',navLabel:'투자자 고르기',searchLabel:'종목 검색',searchPh:'종목 검색: 엔비디아, TSLA',sugLabel:'검색 결과',
- stripLabel:'업종별 비중 막대',cap:'포트폴리오 전체를 업종별로 나눈 막대예요. 칸을 누르면 아래 목록에서 그 회사로 이동해요.',svgLabel:'업종과 회사별 포트폴리오 비중. 같은 내용이 아래 목록에 있어요.',
- glh:'업종별 보유 종목',glsub:'막대 길이는 포트폴리오 비중이에요. 모든 막대가 같은 기준이라 업종이 달라도 바로 비교할 수 있어요. 오른쪽은 직전 분기 대비 주식 수 변화예요.',
- upsH:'늘린 종목',dnsH:'줄인 종목',shiftLabel:'업종 비중 변화와 집중도',conIntro:'숫자가 클수록 적은 종목에 몰아서 투자한다는 뜻이에요. 보통 미국 주식형 펀드는 수백 개 종목에 나눠 담아요.',
+ stripLabel:'업종별 비중 막대',cap:'포트폴리오 전체를 업종별로 나눈 막대입니다. 칸을 누르면 아래 목록에서 그 회사로 이동합니다.',svgLabel:'업종과 회사별 포트폴리오 비중. 같은 내용이 아래 목록에 있습니다.',
+ glh:'업종별 보유 종목',glsub:'막대 길이는 포트폴리오 비중입니다. 모든 막대가 같은 기준이라 업종이 달라도 바로 비교할 수 있습니다. 오른쪽은 직전 분기 대비 주식 수 변화입니다.',
+ upsH:'늘린 종목',dnsH:'줄인 종목',shiftLabel:'업종 비중 변화와 집중도',conIntro:'숫자가 클수록 적은 종목에 몰아서 투자한다는 뜻입니다. 보통 미국 주식형 펀드는 수백 개 종목에 나눠 담습니다.',
  tableLabel:'전체 표',summary:'전체 표로 보기 (보유 주식 수 포함, 머리글을 누르면 정렬)',nth:'이 숫자를 읽을 때 알아둘 것',newsH:'최근 뉴스',
- ovPickH:'비교할 투자자 고르기',ovPickSub:'추천 묶음을 누르거나 투자자를 하나씩 켜고 끌 수 있어요. 고른 곳들만 모아서 아래가 전부 다시 계산돼요.',
- ovPopH:'고른 큰손들이 가장 많이 들고 있는 종목',ovTrH:'이번 분기에 같이 산 종목, 같이 판 종목',ovTrSub:'막대는 주식 수를 늘렸거나 새로 산 곳, 줄였거나 다 판 곳의 수예요. 금액은 분기 말 주가로 계산한 추정치예요.',
- ovBuyH:'같이 산 종목',ovSellH:'같이 판 종목',ovSecH:'투자자별 업종 비중',ovSecSub:'막대 하나가 한 투자자의 포트폴리오 전체예요. 이름을 누르면 그 투자자 페이지로 가요.',
- ovCmpH:'투자자 한눈에 비교',ovCmpSub:'상위 5개 비중이 높을수록 적은 종목에 몰아서 투자해요. 순매매는 분기 말 주가로 계산한 추정치예요.'}
+ ovPickH:'비교할 투자자 고르기',ovPickSub:'추천 묶음을 누르거나 투자자를 하나씩 켜고 끌 수 있습니다. 고른 곳들만 모아서 아래가 전부 다시 계산됩니다.',
+ ovPopH:'고른 큰손들이 가장 많이 들고 있는 종목',ovTrH:'이번 분기에 같이 산 종목, 같이 판 종목',ovTrSub:'막대는 주식 수를 늘렸거나 새로 산 곳, 줄였거나 다 판 곳의 수입니다. 금액은 분기 말 주가로 계산한 추정치입니다.',
+ ovBuyH:'같이 산 종목',ovSellH:'같이 판 종목',ovSecH:'투자자별 업종 비중',ovSecSub:'막대 하나가 한 투자자의 포트폴리오 전체입니다. 이름을 누르면 그 투자자 페이지로 이동합니다.',
+ ovCmpH:'투자자 한눈에 비교',ovCmpSub:'상위 5개 비중이 높을수록 적은 종목에 몰아서 투자합니다. 순매매는 분기 말 주가로 계산한 추정치입니다.'}
 :{brand:'Big Money Portfolios',brandSub:'Famous investors’ 13F filings, made readable',navLabel:'Choose an investor',searchLabel:'Search stocks',searchPh:'Search stocks: Nvidia, TSLA',sugLabel:'Search results',
  stripLabel:'Portfolio weight by sector',cap:'The whole portfolio, split by sector. Click a block to jump to that company below.',svgLabel:'Portfolio weight by sector and company. The same data is in the list below.',
  glh:'Holdings by sector',glsub:'Bar length is portfolio weight, on one scale across every sector. The right column is the change in share count from last quarter.',
@@ -336,7 +336,7 @@ $('nav').querySelector('[aria-current]')?.scrollIntoView({inline:'center',block:
 const OV=ID==='overview';
 let SDP=null;const getSearch=()=>SDP||(SDP=fetch('data/search.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>({inv:[],c:[],err:1})));
 let D=null,GROUPS=[],SH='',goRow=()=>{};
-const loadFail=f=>{$('h1').textContent=K?'데이터를 불러오지 못했어요':'Couldn’t load the data';$('lede').textContent=K?`${f} 파일을 찾지 못했어요. 잠시 뒤에 다시 열어 보세요.`:`${f} wasn’t found. Please try again later.`};
+const loadFail=f=>{$('h1').textContent=K?'데이터를 불러오지 못했습니다':'Couldn’t load the data';$('lede').textContent=K?`${f} 파일을 찾지 못했습니다. 잠시 뒤에 다시 열어 보십시오.`:`${f} wasn’t found. Please try again later.`};
 const chipOf=(ch,isNew,isOut)=>isNew?`<span class="chg new">${K?'신규':'New'}</span>`:isOut?`<span class="chg out">${K?'빠짐':'Exited'}</span>`:ch===0?`<span class="chg same">${K?'그대로':'Unchanged'}</span>`:ch>0?`<span class="chg up">▲ ${pp(ch)}%</span>`:`<span class="chg dn">▼ ${pp(ch)}%</span>`;
 
 if(OV){
@@ -372,20 +372,20 @@ const render=()=>{
   if(h)pop.push([c,h,ws,hl.sort((x,y)=>y[1]-x[1])]);if(b)buy.push([c,b,ba,bl]);if(s)sell.push([c,s,sa,sl])}
  const by=(x,y)=>y[1]-x[1]||y[2]-x[2];pop.sort(by);buy.sort(by);sell.sort(by);
  const P0=pop[0],B0=buy[0],S0=sell[0],nm=x=>x?cn(x[0]):'',one=n===1?sName(sel[0]):'';
- if(!n){$('h1').textContent=K?'비교할 투자자를 골라주세요':'Pick investors to compare';$('lede').textContent=K?'아래에서 추천 묶음을 누르거나 투자자를 하나 이상 골라주세요.':'Choose a preset or at least one investor below.';$('who').textContent='';$('kpis').innerHTML='';
+ if(!n){$('h1').textContent=K?'비교할 투자자를 골라 주십시오':'Pick investors to compare';$('lede').textContent=K?'아래에서 추천 묶음을 누르거나 투자자를 하나 이상 골라 주십시오.':'Choose a preset or at least one investor below.';$('who').textContent='';$('kpis').innerHTML='';
   for(const k of ['ovPop','ovBuy','ovSell','ovSec'])$(k).innerHTML=none;$('ovCmp').innerHTML='';$('ovPopSub').textContent='';return}
- $('h1').textContent=K?(one?(B0?`${one}${ij(one)} 이번 분기에 ${nm(B0)}${jong(nm(B0))?'을':'를'} 가장 많이 늘렸다`:`${one}${ij(one)} 이번 분기에 늘린 종목이 없다`):(B0?(B0[1]>1?`고른 ${n}곳이 이번 분기에 가장 많이 같이 산 종목은 ${nm(B0)}`:`고른 ${n}곳이 겹쳐서 산 종목은 없고, 가장 크게 산 건 ${nm(B0)}`):`고른 ${n}곳은 이번 분기에 늘린 종목이 없다`))
+ $('h1').textContent=K?(one?(B0?`${one}${ij(one)} 이번 분기에 ${nm(B0)}${jong(nm(B0))?'을':'를'} 가장 많이 늘렸다`:`${one}${ij(one)} 이번 분기에 늘린 종목이 없다`):(B0?(B0[1]>1?`고른 ${n}곳이 이번 분기에 가장 많이 같이 산 종목은 ${nm(B0)}`:`고른 ${n}곳이 겹쳐서 산 종목은 없으며, 최대 매수 종목은 ${nm(B0)}`):`고른 ${n}곳은 이번 분기에 늘린 종목이 없다`))
   :(one?(B0?`${one} added most to ${nm(B0)} this quarter`:`${one} added nothing this quarter`):(B0?(B0[1]>1?`${nm(B0)} was bought by the most of your ${n} picks this quarter`:`Your ${n} picks bought nothing in common; the biggest buy was ${nm(B0)}`):`Your ${n} picks added nothing this quarter`));
  const who=n>6?(K?`고른 ${n}곳`:`your ${n} picks`):sel.map(sName).join(', ');
- $('lede').innerHTML=K?`${esc(who)}의 ${P.l} 13F를 모았어요. `+(B0&&n>1?`${S(nm(B0))}${ij(nm(B0))} ${B0[1]}곳이 늘리거나 새로 샀고, `:'')+(S0&&n>1?`${S(nm(S0))}${ij(nm(S0))} ${S0[1]}곳이 줄이거나 다 팔았어요. `:'')+(P0&&n>1?`가장 많은 곳이 들고 있는 종목은 ${S(nm(P0))}(${P0[1]}곳)${jong(nm(P0))?'이에요':'예요'}.`:'')
+ $('lede').innerHTML=K?`${esc(who)}의 ${P.l} 13F를 모았습니다. `+(B0&&n>1?`${S(nm(B0))}${ij(nm(B0))} ${B0[1]}곳이 늘리거나 새로 샀고, `:'')+(S0&&n>1?`${S(nm(S0))}${ij(nm(S0))} ${S0[1]}곳이 줄이거나 다 팔았습니다. `:'')+(P0&&n>1?`가장 많은 곳이 들고 있는 종목은 ${S(nm(P0))}(${P0[1]}곳)입니다.`:'')
   :`We combined the ${P.l} 13Fs of ${esc(who)}. `+(B0&&n>1?`${S(nm(B0))} was added or opened by ${B0[1]} of them`:'')+(S0&&n>1?`, while ${S(nm(S0))} was cut or sold by ${S0[1]}. `:(B0&&n>1?'. ':''))+(P0&&n>1?`The stock held by the most of them is ${S(nm(P0))} (${P0[1]}).`:'');
- $('who').textContent=sel.some(id=>byId[id].passive)?(K?'국민연금·뱅가드·블랙록 같은 지수형은 시장 전체를 따라 사서, 넣으면 결과가 시장 평균에 가까워져요.':'Index-like funds such as NPS, Vanguard and BlackRock buy the whole market, so including them pulls results toward the market average.')
-  :(K?'위에서 투자자를 골라 원하는 곳들만 모아볼 수 있어요.':'Pick investors above to combine just the ones you want.');
+ $('who').textContent=sel.some(id=>byId[id].passive)?(K?'국민연금·뱅가드·블랙록 같은 지수형은 시장 전체를 따라 사서, 넣으면 결과가 시장 평균에 가까워집니다.':'Index-like funds such as NPS, Vanguard and BlackRock buy the whole market, so including them pulls results toward the market average.')
+  :(K?'위에서 투자자를 골라 원하는 곳들만 모아볼 수 있습니다.':'Pick investors above to combine just the ones you want.');
  const tot=sel.reduce((s,id)=>s+byId[id].total,0);
  $('kpis').innerHTML=(K?[['고른 투자자',n+'곳',`전체 ${A.length}곳 중`],['합산 평가액',money(tot),`고른 ${n}곳 13F 합계`],['가장 많이 보유',P0?esc(nm(P0)):'-',P0?`${P0[1]}곳 보유`:''],['가장 많이 같이 산',B0?esc(nm(B0)):'-',B0?`${B0[1]}곳이 늘림`:'']]
   :[['Selected',n,`of ${A.length} investors`],['Combined value',money(tot),`Sum of the ${n} 13Fs`],['Most widely held',P0?esc(nm(P0)):'-',P0?`held by ${P0[1]}`:''],['Most bought',B0?esc(nm(B0)):'-',B0?`added by ${B0[1]}`:'']])
   .map(([a,b,c])=>`<div class="kpi"><span>${a}</span><b>${b}</b><i>${c}</i></div>`).join('');
- $('ovPopSub').textContent=K?`막대는 고른 ${n}곳 중 그 종목을 가진 곳의 수, 아래는 곳마다의 포트폴리오 비중이에요.`:`Bars count how many of your ${n} picks hold the stock; below is each holder’s portfolio weight.`;
+ $('ovPopSub').textContent=K?`막대는 고른 ${n}곳 중 그 종목을 가진 곳의 수, 아래는 곳마다의 포트폴리오 비중입니다.`:`Bars count how many of your ${n} picks hold the stock; below is each holder’s portfolio weight.`;
  const row=(c,cnt,extra,hs,color)=>`<div class="ovr" style="--c:${color}"><div class="nm">${esc(cn(c))}<small>${esc(c[3])}</small><span>${esc(cd(c))}${extra}</span></div><div class="trk"><i style="width:${cnt/n*100}%"></i></div>${cntH(cnt)}<div class="hs">${hs}</div></div>`;
  $('ovPop').innerHTML=pop.slice(0,15).map(([c,h,ws,hl])=>row(c,h,'',hl.map(([k,w])=>`${esc(iN(k))} ${pc(w)}`).join(', '),`var(--g-${esc(c[6])})`)).join('')||none;
  const tr=(l,up)=>l.slice(0,12).map(([c,cnt,amt,hl])=>row(c,cnt,`, ${K?'약 ':'about '}${money(amt)}`,hl.map(([k,v])=>`${esc(iN(k))} ${chg2(v)}`).join(', '),up?'var(--upf)':'var(--dnf)')).join('')||none;
@@ -398,7 +398,7 @@ const render=()=>{
 $('ovPre').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=b.dataset.p==='clear'?[]:PRE[+b.dataset.p][1].slice();render()});
 $('ovChips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const id=b.dataset.id;sel=sel.includes(id)?sel.filter(x=>x!==id):ALL.filter(x=>x===id||sel.includes(x));render()});
 render();
-$('foot').textContent=K?`출처: 미국 증권거래위원회(SEC) EDGAR, 투자자별 13F-HR 공시(${P.l}분). 매매 금액은 분기 말 주가로 계산한 추정치예요. 투자 권유가 아니라 공개된 공시를 정리한 정보예요.`:`Source: SEC EDGAR, each investor’s Form 13F-HR (${P.l}). Trade amounts are estimates at quarter-end prices. This is public filing data, not investment advice.`;
+$('foot').textContent=K?`출처: 미국 증권거래위원회(SEC) EDGAR, 투자자별 13F-HR 공시(${P.l}분). 매매 금액은 분기 말 주가로 계산한 추정치입니다. 투자 권유가 아니라 공개된 공시를 정리한 정보입니다.`:`Source: SEC EDGAR, each investor’s Form 13F-HR (${P.l}). Trade amounts are estimates at quarter-end prices. This is public filing data, not investment advice.`;
 }else{
 // ===== 투자자 한 곳 =====
 try{const r=await fetch(`data/${ID}.json`,{cache:'no-cache'});if(!r.ok)throw new Error(r.status);D=await r.json()}catch(e){loadFail(`data/${ID}.json`);return}
@@ -421,7 +421,7 @@ document.title=SH+(K?' 13F 포트폴리오':' 13F Portfolio');
 $('who').textContent=IV(inv,'who')||'';
 $('when').textContent=K?`${P.l} 공시, ${day(D.filed)} 공개`:`${P.l} filings, released ${day(D.filed)}`;
 {const latest=IX.reduce((m,x)=>x.period>m?x.period:m,D.period);
- if(D.period<latest){const s=$('stale');s.hidden=false;s.textContent=K?`${SH}의 가장 최근 13F는 ${P.l}분이에요. 다른 투자자들보다 늦어서, 아래 내용은 그 시점 기준이에요.`:`${SH}’s latest 13F covers ${P.l}, older than the other investors’ filings, so everything below is as of then.`}}
+ if(D.period<latest){const s=$('stale');s.hidden=false;s.textContent=K?`${SH}의 가장 최근 13F는 ${P.l}분입니다. 다른 투자자들보다 늦어서, 아래 내용은 그 시점 기준입니다.`:`${SH}’s latest 13F covers ${P.l}, older than the other investors’ filings, so everything below is as of then.`}}
 
 // 자동 문장: 제목과 설명
 {const gs=Object.values(GM),sG=gs.filter(g=>g.net<-1).sort((a,b)=>a.net-b.net)[0],bG=gs.filter(g=>g.net>1).sort((a,b)=>b.net-a.net)[0];
@@ -431,12 +431,12 @@ $('when').textContent=K?`${P.l} 공시, ${day(D.filed)} 공개`:`${P.l} filings,
  const Lx=[],ts=dns[0],tb=ups[0],withD=r=>NM(r)+(DS(r)?` (${DS(r)})`:'');
  const nn=news.filter(r=>r!==tb),oo=outs.filter(r=>r!==ts),list=l=>l.slice(0,3).map(r=>S(withD(r))).join(', ');
  if(K){
-  if(ts)Lx.push(ts.sh===0?`가장 크게 줄어든 건 ${S(ts.ko)}${jong(ts.ko)?'이에요':'예요'}. 직전 분기에 ${shares(ts.prev)}, 약 ${money(ts.tr)}어치 있었는데 이번에 빠졌어요.`:`${S(ts.ko)}${jong(ts.ko)?'을':'를'} 가장 많이 팔았어요. ${shares(ts.prev-ts.sh)}(보유량의 ${pp(ts.ch)}%), 약 ${money(ts.tr)}어치예요.`);
-  if(tb)Lx.push(tb.prev===0?`${ts?'반대로 ':''}가장 많이 산 건 새로 산 ${S(tb.ko)}${jong(tb.ko)?'이에요':'예요'}. 약 ${money(tb.tr)}어치예요.`:`${ts?'반대로 ':''}가장 많이 산 건 ${S(tb.ko)}${jong(tb.ko)?'이에요':'예요'}. 보유 주식을 ${pp(tb.ch)}% 늘렸고 약 ${money(tb.tr)}어치예요.`);
-  const end=l=>l.length>3?'예요':jong(withD(l[l.length-1]))?'이에요':'예요',more=l=>l.length>3?` 등 ${l.length}개`:'';
+  if(ts)Lx.push(ts.sh===0?`가장 크게 줄어든 종목은 ${S(ts.ko)}입니다. 직전 분기에 ${shares(ts.prev)}, 약 ${money(ts.tr)}어치 있었는데 이번에 빠졌습니다.`:`${S(ts.ko)}${jong(ts.ko)?'을':'를'} 가장 많이 팔았습니다. ${shares(ts.prev-ts.sh)}(보유량의 ${pp(ts.ch)}%), 약 ${money(ts.tr)}어치입니다.`);
+  if(tb)Lx.push(tb.prev===0?`${ts?'반대로 ':''}가장 많이 산 종목은 새로 산 ${S(tb.ko)}입니다. 약 ${money(tb.tr)}어치입니다.`:`${ts?'반대로 ':''}가장 많이 산 종목은 ${S(tb.ko)}입니다. 보유 주식을 ${pp(tb.ch)}% 늘렸고 약 ${money(tb.tr)}어치입니다.`);
+  const end=l=>'입니다',more=l=>l.length>3?` 등 ${l.length}개`:'';
   if(nn.length)Lx.push(`${nn.length<news.length?'그 밖에 ':''}새로 산 회사는 ${list(nn)}${more(nn)}${end(nn)}.`);
   if(oo.length)Lx.push(`${oo.length<outs.length?'그 밖에 ':''}빠진 회사는 ${list(oo)}${more(oo)}${end(oo)}.`);
-  Lx.push(`${held.length}개 회사 중 ${same.length}개는 한 주도 건드리지 않았어요.`)}
+  Lx.push(`${held.length}개 회사 중 ${same.length}개는 한 주도 건드리지 않았습니다.`)}
  else{
   if(ts)Lx.push(ts.sh===0?`The biggest drop was ${S(NM(ts))}: it held ${shares(ts.prev)}, about ${money(ts.tr)}, last quarter and now holds none.`:`Its biggest sale was ${S(NM(ts))}: ${shares(ts.prev-ts.sh)} (${pp(ts.ch)}% of the stake), about ${money(ts.tr)}.`);
   if(tb)Lx.push(tb.prev===0?`${ts?'On the buy side, its':'Its'} biggest purchase was a new stake in ${S(NM(tb))}, about ${money(tb.tr)}.`:`${ts?'On the buy side, it':'It'} added most to ${S(NM(tb))}, growing the stake ${pp(tb.ch)}% (about ${money(tb.tr)}).`);
@@ -495,7 +495,7 @@ $('glist').addEventListener('click',e=>{const b=e.target.closest('.more');if(!b)
 {const net=buy-sell,none=!ups.length&&!dns.length;
  $('trh').textContent=K?(none?'이번 분기엔 사고판 종목이 없다':Math.abs(net)<50?'산 돈과 판 돈이 거의 같았다':net<0?`판 돈이 산 돈보다 약 ${money(net)} 많았다`:`산 돈이 판 돈보다 약 ${money(net)} 많았다`)
   :(none?'No trades this quarter':Math.abs(net)<50?'Buys and sells were about even':net<0?`It sold about ${money(net)} more than it bought`:`It bought about ${money(net)} more than it sold`);
- $('trsub').textContent=K?`주식 수가 바뀐 회사는 ${ups.length+dns.length}개예요. 금액은 ${day(D.period)} 주가로 계산한 추정치라 실제 거래 금액과는 달라요.`
+ $('trsub').textContent=K?`주식 수가 바뀐 회사는 ${ups.length+dns.length}개입니다. 금액은 ${day(D.period)} 주가로 계산한 추정치라 실제 거래 금액과는 다릅니다.`
   :`${(ups.length+dns.length).toLocaleString('en-US')} holdings changed share count. Amounts are estimates at ${day(D.period)} prices, not actual trade prices.`;
  const mx=Math.max(1,...all.map(r=>Math.abs(r.tr)));
  const det=r=>r.prev===0?(K?'새로 '+shares(r.sh)+' 매수':'New: '+shares(r.sh)):r.sh===0?(K?shares(r.prev)+' 모두 빠짐':'Exited: '+shares(r.prev)):shares(r.prev).replace(K?/ 주$/:/ shares$/,'')+' → '+shares(r.sh)+' ('+(r.ch>0?'+':'−')+pp(r.ch)+'%)';
@@ -510,17 +510,17 @@ $('glist').addEventListener('click',e=>{const b=e.target.closest('.more');if(!b)
   :(moved?`${GN(gd)} fell ${Math.abs(gd.d).toFixed(1)} pts while ${GN(gu)} rose ${gu.d.toFixed(1)} pts`:'Sector weights barely moved');
  const why=g=>{const vc=g.v-g.pv,n=g.net,G=GN(g);if(Math.abs(vc)<1)return '';const r=vc?Math.round(Math.min(100,n/vc*100)):0;
   if(K){const j=jo(G,'은','는');
-   if(vc>0){if(n<=0)return `${j} ${n<0?'오히려 판 게 더 많은데':'사고판 게 없는데'} 평가액이 늘었어요. 주가가 오른 영향이에요.`;return r>=70?`${j} 늘어난 평가액 대부분이 더 산 몫이에요.`:`${j} 늘어난 평가액 중 약 ${r}%만 더 산 몫이고, 나머지는 주가가 오른 영향이에요.`}
-   if(n>=0)return `${j} ${n>0?'더 샀는데도':'사고판 게 없는데'} 평가액이 줄었어요. 주가가 내린 영향이에요.`;return r>=70?`${j} 줄어든 평가액 대부분이 판 몫이에요.`:`${j} 줄어든 평가액 중 약 ${r}%만 판 몫이고, 나머지는 주가가 내린 영향이에요.`}
+   if(vc>0){if(n<=0)return `${j} ${n<0?'오히려 판 것이 더 많은데':'사고판 것이 없는데'} 평가액이 늘었습니다. 주가가 오른 영향입니다.`;return r>=70?`${j} 늘어난 평가액 대부분이 더 산 몫입니다.`:`${j} 늘어난 평가액 중 약 ${r}%만 더 산 몫이고, 나머지는 주가가 오른 영향입니다.`}
+   if(n>=0)return `${j} ${n>0?'더 샀는데도':'사고판 것이 없는데'} 평가액이 줄었습니다. 주가가 내린 영향입니다.`;return r>=70?`${j} 줄어든 평가액 대부분이 판 몫입니다.`:`${j} 줄어든 평가액 중 약 ${r}%만 판 몫이고, 나머지는 주가가 내린 영향입니다.`}
   if(vc>0){if(n<=0)return `${G} ${n<0?'was a net seller':'saw no trading'}, yet its value rose on higher prices.`;return r>=70?`Most of the increase in ${G} came from buying.`:`Only about ${r}% of the increase in ${G} came from buying; the rest was rising prices.`}
   if(n>=0)return `${G} ${n>0?'was a net buyer':'saw no trading'}, yet its value fell on lower prices.`;return r>=70?`Most of the decline in ${G} came from selling.`:`Only about ${r}% of the decline in ${G} came from selling; the rest was falling prices.`};
- $('shsub').textContent=(K?'막대는 이번 분기 비중, 세로선은 직전 분기 비중이에요. ':'Bars show this quarter’s weight; the line marks last quarter. ')+[why(gd),why(gu)].filter(Boolean).join(' ');
+ $('shsub').textContent=(K?'막대는 이번 분기 비중, 세로선은 직전 분기 비중입니다. ':'Bars show this quarter’s weight; the line marks last quarter. ')+[why(gd),why(gu)].filter(Boolean).join(' ');
  const smax=Math.max(...gs.map(g=>Math.max(g.w,g.pw)));
  $('shifts').innerHTML=gs.map(g=>`<div class="sec" style="--c:var(--g-${g.id})"><span><i class="sw"></i>${esc(GN(g))}</span><div class="t"><i style="width:${g.w/smax*100}%"></i><u style="left:${g.pw/smax*100}%"></u></div><span class="p">${pc(g.w)}</span><span class="c">${pts(g.d)}</span></div>`).join('')}
 $('conh').textContent=K?`상위 5개 회사가 전체의 ${Math.round(top5)}%를 차지한다`:`The top 5 holdings are ${Math.round(top5)}% of the portfolio`;
 {const small=held.filter(r=>r.w<1).length;
  $('stats').innerHTML=(K?[[Math.round(top5)+'%','상위 5개 회사'],[Math.round(top10)+'%','상위 10개 회사'],[small+'개','비중 1% 미만인 회사']]:[[Math.round(top5)+'%','Top 5 holdings'],[Math.round(top10)+'%','Top 10 holdings'],[small.toLocaleString('en-US'),'Holdings under 1%']]).map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')}
-$('consub').textContent=K?`1위 ${jo(held[0].ko,'은','는')} 혼자 전체의 ${held[0].w.toFixed(1)}%예요.`:`The largest, ${NM(held[0])}, is ${held[0].w.toFixed(1)}% on its own.`;
+$('consub').textContent=K?`1위 ${jo(held[0].ko,'은','는')} 혼자 전체의 ${held[0].w.toFixed(1)}%입니다.`:`The largest, ${NM(held[0])}, is ${held[0].w.toFixed(1)}% on its own.`;
 
 // 전체 표 (처음 펼칠 때 그림)
 const cols=K?[['n','종목',0],['g','업종',0],['v','평가액',1],['w','비중',1],['sh','보유 주식',1],['ch','주식 수 변화',1]]:[['n','Stock',0],['g','Sector',0],['v','Value',1],['w','Weight',1],['sh','Shares',1],['ch','Change',1]];
@@ -534,14 +534,14 @@ $('th').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)re
 
 // 안내와 출처
 {const miss=IV(inv,'missing')||'',note=IV(inv,'note');
- const N=K?[['늦게 공개되는 자료예요',`${day(D.period)} 기준 보유 현황이고, ${day(D.filed)}에 공개됐어요. 지금은 이미 사고팔았을 수 있어요.`],
-  ['미국 상장 주식만 나와요','현금, 채권, 미국 밖에서 상장된 주식, 비상장 회사는 13F 공시에 없어요. '+miss],
-  ['새로 생기거나 빠진 종목은 매매가 아닐 수도 있어요','빠진 종목은 다 팔았거나 인수·합병으로 상장폐지된 경우예요. 새 종목도 새로 샀거나, 상장·분사로 새로 생긴 주식일 수 있어요. 13F만으로는 둘을 구분할 수 없어요.'],
-  ['매매 금액은 추정치예요',`주식 수 변화에 ${day(D.period)} 주가를 곱해서 계산했어요. 실제로 거래한 가격은 공개되지 않아요.`],
-  ['누가 골랐는지는 안 나와요','13F에는 회사 단위로만 나오고, 어떤 운용역이 골랐는지는 나오지 않아요.'],
-  ['산 주식만 보이고, 반대로 건 건 안 보여요','공매도와 대부분의 옵션은 13F에 안 나와요. 헤지펀드는 이걸 많이 써서, 어떤 종목을 들고 있어도 다른 데서 반대로 걸어뒀을 수 있어요.'],
-  ['업종은 이 사이트가 나눈 거예요','공시에는 업종이 없어서 SEC에 등록된 업종 코드로 자동 분류하고, 유명한 회사는 직접 손봤어요. 같은 회사의 여러 주식(예: 알파벳 A와 C)은 합쳤어요.'],
-  ['투자 권유가 아니에요','공개된 공시를 보기 쉽게 정리한 정보일 뿐이에요. 종목을 사거나 팔라는 뜻이 아니에요.']]
+ const N=K?[['늦게 공개되는 자료입니다',`${day(D.period)} 기준 보유 현황이고, ${day(D.filed)}에 공개됐습니다. 지금은 이미 사고팔았을 수 있습니다.`],
+  ['미국 상장 주식만 나옵니다','현금, 채권, 미국 밖에서 상장된 주식, 비상장 회사는 13F 공시에 없습니다. '+miss],
+  ['새로 생기거나 빠진 종목은 매매가 아닐 수도 있습니다','빠진 종목은 다 팔았거나 인수·합병으로 상장폐지된 경우입니다. 새 종목도 새로 샀거나, 상장·분사로 새로 생긴 주식일 수 있습니다. 13F만으로는 둘을 구분할 수 없습니다.'],
+  ['매매 금액은 추정치입니다',`주식 수 변화에 ${day(D.period)} 주가를 곱해서 계산했습니다. 실제로 거래한 가격은 공개되지 않습니다.`],
+  ['누가 골랐는지는 나오지 않습니다','13F에는 회사 단위로만 나오고, 어떤 운용역이 골랐는지는 나오지 않습니다.'],
+  ['산 주식만 보이고, 반대 방향 베팅은 보이지 않습니다','공매도와 대부분의 옵션은 13F에 나오지 않습니다. 헤지펀드는 이를 많이 활용하기 때문에, 어떤 종목을 들고 있어도 다른 곳에서 반대 방향으로 베팅했을 수 있습니다.'],
+  ['업종은 이 사이트가 나눈 것입니다','공시에는 업종이 없어서 SEC에 등록된 업종 코드로 자동 분류하고, 유명한 회사는 직접 보정했습니다. 같은 회사의 여러 주식(예: 알파벳 A와 C)은 합쳤습니다.'],
+  ['투자 권유가 아닙니다','공개된 공시를 보기 쉽게 정리한 정보일 뿐입니다. 종목을 사거나 팔라는 뜻이 아닙니다.']]
  :[['This data arrives late',`Holdings are as of ${day(D.period)} and were made public on ${day(D.filed)}. The investor may have traded since.`],
   ['Only US-listed stocks appear','Cash, bonds, stocks listed outside the US and private companies are not in 13F filings. '+miss],
   ['New and exited positions aren’t always trades','An exit can be a sale or an acquisition that delisted the stock. A new position can be a purchase, an IPO or a spin-off. A 13F can’t tell them apart.'],
@@ -553,7 +553,7 @@ $('th').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)re
  if(note)N.push([K?SH+'에 대해':'About '+SH,note]);
  $('notes').innerHTML=N.map(([a,b])=>`<li><b>${esc(a)}</b>${esc(b)}</li>`).join('');
  const link=`<a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=${encodeURIComponent(D.cik)}&amp;type=13F-HR">${K?'SEC에서 원본 보기':'View the original filings at the SEC'}</a>`;
- $('foot').innerHTML=K?`출처: 미국 증권거래위원회(SEC) EDGAR, ${esc(inv.name)} 13F-HR 공시${D.filers>1?`(자회사 ${D.filers}곳 합산)`:''}. ${P.l}분(접수번호 ${esc(D.acc)}, ${esc(D.filed)} 제출)과 직전 분기분(${esc(D.prevAcc)})을 비교했어요. ${link}`
+ $('foot').innerHTML=K?`출처: 미국 증권거래위원회(SEC) EDGAR, ${esc(inv.name)} 13F-HR 공시${D.filers>1?`(자회사 ${D.filers}곳 합산)`:''}. ${P.l}분(접수번호 ${esc(D.acc)}, ${esc(D.filed)} 제출)과 직전 분기분(${esc(D.prevAcc)})을 비교했습니다. ${link}`
   :`Source: SEC EDGAR, ${esc(IV(inv,'name'))} Form 13F-HR${D.filers>1?` (${D.filers} affiliated filers combined)`:''}. Compares ${P.l} (accession ${esc(D.acc)}, filed ${esc(D.filed)}) with the previous quarter (${esc(D.prevAcc)}). ${link}`}
 
 // 최근 뉴스: 구글 뉴스에서 매일 받아둔 것 (제목·언론사·날짜·링크만). 한국어 기사가 없으면 영어 기사로
@@ -561,7 +561,7 @@ try{const r=await fetch('data/news.json',{cache:'no-cache'});if(!r.ok)throw 0;co
  let list=NW[L]||[],fb=false;if(!list.length&&K&&(NW.en||[]).length){list=NW.en;fb=true}
  if(!list.length)throw 0;
  $('news').innerHTML=list.map(n=>`<li><a href="${/^https?:\/\//.test(n.u)?esc(n.u):'#'}" rel="noopener">${esc(n.t)}</a><span>${esc(n.s)}${n.d?', '+day(n.d):''}</span></li>`).join('');
- $('nwsub').textContent=(K?'구글 뉴스에서 최근 30일 기사를 찾아 매일 업데이트해요. 이름이 같은 다른 사람 기사가 섞일 수 있어요.':'Found on Google News from the last 30 days and updated daily. Stories about someone with the same name can slip in.')+(fb?' 한국어 기사가 없어서 영어 기사를 보여줘요.':'')}
+ $('nwsub').textContent=(K?'구글 뉴스에서 최근 30일 기사를 찾아 매일 업데이트합니다. 이름이 같은 다른 사람 기사가 섞일 수 있습니다.':'Found on Google News from the last 30 days and updated daily. Stories about someone with the same name can slip in.')+(fb?' 한국어 기사가 없어서 영어 기사를 보여줍니다.':'')}
 catch(e){$('nwsec').hidden=true}
 }
 
@@ -579,15 +579,15 @@ catch(e){$('nwsec').hidden=true}
   return out.sort((a,b)=>a[0]-b[0]).slice(0,8).map(x=>x[1])}; // 같은 점수면 보유 금액이 큰 종목이 먼저 (파일이 그 순서)
  const holders=c=>c[7].filter(h=>h[1]>0);
  const soldOut=c=>c[7].filter(h=>h[1]===0).sort((a,b)=>b[2]-a[2]); // 이번 분기에 전부 정리한 곳 (직전 분기 금액 큰 순)
- const showSug=()=>{sug.innerHTML=SD.err?`<li class="none">${K?'검색 데이터를 불러오지 못했어요':'Couldn’t load search data'}</li>`:hits.length?hits.map((c,i)=>{const n=holders(c).length,g=soldOut(c).length;
-   return `<li role="option" id="o${i}" data-i="${i}" aria-selected="${i===cur}"><b>${esc(cN(c))}</b><small>${esc(c[3])}</small><span>${esc(cD(c)||gname(c[6]))}, ${K?`큰손 ${n}곳 보유${g?`, ${g}곳 전부 정리`:''}`:`held by ${n} investor${n===1?'':'s'}${g?`, ${g} sold out`:''}`}</span></li>`}).join(''):`<li class="none">${K?'찾는 종목이 없어요':'No matching stocks'}</li>`;
+ const showSug=()=>{sug.innerHTML=SD.err?`<li class="none">${K?'검색 데이터를 불러오지 못했습니다':'Couldn’t load search data'}</li>`:hits.length?hits.map((c,i)=>{const n=holders(c).length,g=soldOut(c).length;
+   return `<li role="option" id="o${i}" data-i="${i}" aria-selected="${i===cur}"><b>${esc(cN(c))}</b><small>${esc(c[3])}</small><span>${esc(cD(c)||gname(c[6]))}, ${K?`큰손 ${n}곳 보유${g?`, ${g}곳 전부 정리`:''}`:`held by ${n} investor${n===1?'':'s'}${g?`, ${g} sold out`:''}`}</span></li>`}).join(''):`<li class="none">${K?'찾는 종목이 없습니다':'No matching stocks'}</li>`;
   sug.hidden=false;qEl.setAttribute('aria-expanded','true');if(cur>=0){qEl.setAttribute('aria-activedescendant','o'+cur);$('o'+cur)?.scrollIntoView({block:'nearest'})}else qEl.removeAttribute('aria-activedescendant')};
  const hideSug=()=>{sug.hidden=true;qEl.setAttribute('aria-expanded','false');qEl.removeAttribute('aria-activedescendant')};
  const chg=h=>chipOf(h[3]==='N'||h[3]==='X'?null:h[3],h[3]==='N',h[3]==='X');
  const pick=c=>{hideSug();qEl.value=cN(c);const hs=holders(c),gone=soldOut(c),wm=Math.max(...hs.map(h=>h[1]),1e-6),mine=hs.some(h=>SD.inv[h[0]]===ID);
-  const lead=K?(hs.length?`큰손 ${IX.length}곳 중 <b>${hs.length}곳</b>이 갖고 있어요.`:'지금 이 종목을 가진 큰손은 없어요.')+(gone.length?` <b>${gone.length}곳</b>은 이번 분기에 전부 정리했어요.`:'')
+  const lead=K?(hs.length?`큰손 ${IX.length}곳 중 <b>${hs.length}곳</b>이 갖고 있습니다.`:'지금 이 종목을 가진 큰손은 없습니다.')+(gone.length?` <b>${gone.length}곳</b>은 이번 분기에 전부 정리했습니다.`:'')
    :(hs.length?`Held by <b>${hs.length} of ${IX.length}</b> investors.`:'None of the investors hold it now.')+(gone.length?` <b>${gone.length}</b> sold out this quarter.`:'');
-  const how=K?'비중은 그 투자자 포트폴리오에서 차지하는 몫이고, 오른쪽은 직전 분기 대비 주식 수 변화예요.':'Weight is its share of each investor’s portfolio; the right column is the change in share count from last quarter.';
+  const how=K?'비중은 그 투자자 포트폴리오에서 차지하는 몫이고, 오른쪽은 직전 분기 대비 주식 수 변화입니다.':'Weight is its share of each investor’s portfolio; the right column is the change in share count from last quarter.';
   found.innerHTML=`<div class="fh"><div><h2>${esc(cN(c))}${c[3]?`<small>${esc(c[3])}</small>`:''}</h2><p class="sub">${lead} ${esc(cD(c)||gname(c[6]))}. ${how}</p></div><button class="fclose" type="button">${K?'닫기':'Close'}</button></div>`+
    hs.map(h=>`<div class="frow${SD.inv[h[0]]===ID?' me':''}" style="--c:var(--g-${esc(c[6])})"><a href="#${esc(SD.inv[h[0]])}" data-go="${esc(c[0])}">${esc(iname(h[0]))}</a><div class="trk"><i style="width:${h[1]/wm*100}%"></i></div><span class="pc">${pc(h[1])}</span><span class="v">${money(h[2])}</span>${chg(h)}</div>`).join('')+
    // 전부 정리한 곳도 같은 표 형식으로 (비중 없음, 금액은 직전 분기 기준)
