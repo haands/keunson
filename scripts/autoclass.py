@@ -18,6 +18,8 @@ FUND_TYPES = {"ETP", "Mutual Fund", "Closed-End Fund", "Open-End Fund", "Unit Tr
 
 # 자주 나오는 업종코드는 정확히, 나머지는 범위로 나눈다. (묶음 id, 한글 설명, 영어 설명)
 EXACT = {
+    5065: ("tech", "전자부품 유통", "Electronics distribution"), 5122: ("health", "의약품 유통", "Drug distribution"),
+    4481: ("cons", "크루즈", "Cruise lines"),
     1311: ("energy", "석유·가스 생산", "Oil & gas production"), 1381: ("energy", "석유 시추", "Oil drilling"),
     1382: ("energy", "석유·가스 탐사", "Oil & gas exploration"), 1389: ("energy", "석유·가스 서비스", "Oil & gas services"),
     1531: ("indus", "주택 건설", "Homebuilding"), 2080: ("cons", "음료", "Beverages"), 2082: ("cons", "맥주", "Beer"),
@@ -76,11 +78,14 @@ RANGES = [
     (3640, 3649, "indus", "전기 장비", "Electrical equipment"), (3650, 3659, "cons", "가전·오디오", "Consumer electronics"),
     (3660, 3699, "tech", "전자·통신 장비", "Electronics & telecom equipment"), (3700, 3719, "cons", "자동차", "Automakers"),
     (3720, 3729, "indus", "항공·우주", "Aerospace"), (3730, 3749, "indus", "운송 장비", "Transport equipment"),
-    (3750, 3799, "cons", "레저 차량", "Recreational vehicles"), (3800, 3829, "tech", "측정·전자 장비", "Instruments & electronics"),
+    (3750, 3759, "cons", "오토바이·자전거", "Motorcycles & bicycles"), (3760, 3769, "indus", "우주·방산", "Space & missiles"),
+    (3770, 3799, "indus", "운송 장비", "Transport equipment"), (3800, 3821, "tech", "측정·전자 장비", "Instruments & electronics"),
+    (3822, 3824, "indus", "산업용 계측·제어", "Industrial controls & instruments"), (3825, 3825, "tech", "계측 장비", "Test & measurement"),
+    (3826, 3826, "health", "실험·분석 장비", "Lab & analytical instruments"), (3827, 3829, "tech", "측정·광학 장비", "Instruments & optics"),
     (3830, 3859, "health", "의료기기", "Medical devices"), (3860, 3899, "tech", "광학·전자 장비", "Optical & electronic equipment"),
     (3900, 3999, "cons", "잡화", "Miscellaneous goods"), (4000, 4799, "indus", "운송·물류", "Transportation & logistics"),
-    (4800, 4829, "tech", "통신 서비스", "Telecom services"), (4830, 4899, "cons", "방송·미디어", "Broadcasting & media"),
-    (4900, 4999, "energy", "유틸리티", "Utilities"), (5000, 5199, "indus", "도매", "Wholesale"), (5200, 5999, "cons", "소매", "Retail"),
+    (4800, 4829, "tech", "통신 서비스", "Telecom services"), (4830, 4889, "cons", "방송·미디어", "Broadcasting & media"), (4890, 4899, "tech", "통신 서비스", "Communications services"),
+    (4950, 4959, "indus", "폐기물 처리", "Waste management"), (4900, 4999, "energy", "유틸리티", "Utilities"), (5140, 5149, "cons", "식품 유통", "Food distribution"), (5000, 5199, "indus", "도매", "Wholesale"), (5200, 5999, "cons", "소매", "Retail"),
     (6000, 6199, "fin", "은행·금융", "Banks & finance"), (6200, 6299, "fin", "증권·자산운용", "Brokerage & asset management"),
     (6300, 6499, "fin", "보험", "Insurance"), (6500, 6599, "etc", "부동산", "Real estate"),
     (6700, 6799, "fin", "지주·투자회사", "Holding & investment companies"), (7000, 7099, "cons", "호텔·숙박", "Hotels & lodging"),

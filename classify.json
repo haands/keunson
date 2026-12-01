@@ -813,13 +813,15 @@
    "ko": "부킹홀딩스",
    "d": "여행 예약",
    "nm": "Booking Holdings",
-   "de": "Travel booking"
+   "de": "Travel booking",
+   "g": "cons"
   },
   "ABNB": {
    "ko": "에어비앤비",
    "d": "숙박 공유",
    "nm": "Airbnb",
-   "de": "Home rentals"
+   "de": "Home rentals",
+   "g": "cons"
   },
   "CMG": {
    "ko": "치폴레",
@@ -1358,6 +1360,223 @@
    "g": "etc",
    "nm": "Matthews Korea Active ETF",
    "de": "ETF"
+  },
+  "ACN": {
+   "ko": "액센츄어",
+   "d": "IT 컨설팅",
+   "g": "tech",
+   "nm": "Accenture",
+   "de": "IT consulting"
+  },
+  "DASH": {
+   "ko": "도어대시",
+   "d": "음식 배달",
+   "g": "cons",
+   "nm": "DoorDash",
+   "de": "Food delivery"
+  },
+  "EBAY": {
+   "ko": "이베이",
+   "d": "온라인 장터",
+   "g": "cons",
+   "nm": "eBay",
+   "de": "Online marketplace"
+  },
+  "MSCI": {
+   "ko": "MSCI",
+   "d": "지수·투자 분석",
+   "g": "fin",
+   "nm": "MSCI",
+   "de": "Indexes & analytics"
+  },
+  "DHR": {
+   "ko": "다나허",
+   "d": "생명과학 장비",
+   "g": "health",
+   "nm": "Danaher",
+   "de": "Life sciences tools"
+  },
+  "A": {
+   "ko": "애질런트",
+   "d": "실험·분석 장비",
+   "g": "health",
+   "nm": "Agilent",
+   "de": "Lab instruments"
+  },
+  "KEYS": {
+   "ko": "키사이트",
+   "d": "전자 계측 장비",
+   "g": "tech",
+   "nm": "Keysight",
+   "de": "Electronic test equipment"
+  },
+  "ROK": {
+   "ko": "로크웰 오토메이션",
+   "d": "공장 자동화",
+   "g": "indus",
+   "nm": "Rockwell Automation",
+   "de": "Factory automation"
+  },
+  "SHW": {
+   "ko": "셔윈윌리엄스",
+   "d": "페인트",
+   "g": "indus",
+   "nm": "Sherwin-Williams",
+   "de": "Paint & coatings"
+  },
+  "FAST": {
+   "ko": "패스널",
+   "d": "산업용 부품 유통",
+   "g": "indus",
+   "nm": "Fastenal",
+   "de": "Industrial supplies"
+  },
+  "CPRT": {
+   "ko": "코파트",
+   "d": "중고차 경매",
+   "g": "indus",
+   "nm": "Copart",
+   "de": "Vehicle auctions"
+  },
+  "RCL": {
+   "ko": "로열캐리비안",
+   "d": "크루즈",
+   "g": "cons",
+   "nm": "Royal Caribbean",
+   "de": "Cruise line"
+  },
+  "CCL": {
+   "ko": "카니발",
+   "d": "크루즈",
+   "g": "cons",
+   "nm": "Carnival",
+   "de": "Cruise line"
+  },
+  "NCLH": {
+   "ko": "노르웨이지안 크루즈",
+   "d": "크루즈",
+   "g": "cons",
+   "nm": "Norwegian Cruise Line",
+   "de": "Cruise line"
+  },
+  "EXPE": {
+   "ko": "익스피디아",
+   "d": "여행 예약",
+   "g": "cons",
+   "nm": "Expedia",
+   "de": "Travel booking"
+  },
+  "CTAS": {
+   "ko": "신타스",
+   "d": "유니폼·업무 서비스",
+   "g": "indus",
+   "nm": "Cintas",
+   "de": "Uniforms & business services"
+  },
+  "GLW": {
+   "ko": "코닝",
+   "d": "특수 유리·광섬유",
+   "g": "tech",
+   "nm": "Corning",
+   "de": "Specialty glass & fiber optics"
+  },
+  "TEL": {
+   "ko": "TE 커넥티비티",
+   "d": "커넥터·센서",
+   "g": "tech",
+   "nm": "TE Connectivity",
+   "de": "Connectors & sensors"
+  },
+  "MMM": {
+   "ko": "3M",
+   "d": "산업 소재",
+   "g": "indus",
+   "nm": "3M",
+   "de": "Industrial conglomerate"
+  },
+  "PCAR": {
+   "ko": "팩카",
+   "d": "트럭",
+   "g": "indus",
+   "nm": "Paccar",
+   "de": "Trucks"
+  },
+  "RKLB": {
+   "ko": "로켓랩",
+   "d": "로켓·우주선",
+   "g": "indus",
+   "nm": "Rocket Lab",
+   "de": "Rockets & spacecraft"
+  },
+  "ASTS": {
+   "ko": "AST 스페이스모바일",
+   "d": "위성 통신",
+   "g": "tech",
+   "nm": "AST SpaceMobile",
+   "de": "Satellite communications"
+  },
+  "WM": {
+   "ko": "웨이스트 매니지먼트",
+   "d": "폐기물 처리",
+   "g": "indus",
+   "nm": "Waste Management",
+   "de": "Waste management"
+  },
+  "MCK": {
+   "ko": "맥케슨",
+   "d": "의약품 유통",
+   "g": "health",
+   "nm": "McKesson",
+   "de": "Drug distribution"
+  },
+  "SYY": {
+   "ko": "시스코(Sysco)",
+   "d": "식품 유통",
+   "g": "cons",
+   "nm": "Sysco",
+   "de": "Food distribution"
+  },
+  "FISV": {
+   "ko": "파이서브",
+   "d": "결제 처리",
+   "g": "fin",
+   "nm": "Fiserv",
+   "de": "Payment processing"
+  },
+  "GPN": {
+   "ko": "글로벌 페이먼츠",
+   "d": "결제 처리",
+   "g": "fin",
+   "nm": "Global Payments",
+   "de": "Payment processing"
+  },
+  "CPAY": {
+   "ko": "코페이",
+   "d": "법인 결제",
+   "g": "fin",
+   "nm": "Corpay",
+   "de": "Corporate payments"
+  },
+  "HLF": {
+   "ko": "허벌라이프",
+   "d": "건강기능식품",
+   "g": "cons",
+   "nm": "Herbalife",
+   "de": "Nutrition products"
+  },
+  "NUS": {
+   "ko": "뉴스킨",
+   "d": "화장품·건강식품",
+   "g": "cons",
+   "nm": "Nu Skin",
+   "de": "Personal care & nutrition"
+  },
+  "DPZ": {
+   "ko": "도미노피자",
+   "d": "피자 체인",
+   "g": "cons",
+   "nm": "Domino's Pizza",
+   "de": "Pizza chain"
   }
  }
 }
