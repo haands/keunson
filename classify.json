@@ -348,14 +348,16 @@
    "d": "구글 검색·유튜브",
    "id": "googl",
    "nm": "Alphabet",
-   "de": "Google search & YouTube"
+   "de": "Google search & YouTube",
+   "g": "tech"
   },
   "GOOG": {
    "ko": "알파벳",
    "d": "구글 검색·유튜브",
    "id": "googl",
    "nm": "Alphabet",
-   "de": "Google search & YouTube"
+   "de": "Google search & YouTube",
+   "g": "tech"
   },
   "META": {
    "ko": "메타",
@@ -506,25 +508,29 @@
    "ko": "ASML",
    "d": "반도체 장비",
    "nm": "ASML",
-   "de": "Chipmaking equipment"
+   "de": "Chipmaking equipment",
+   "g": "tech"
   },
   "AMAT": {
    "ko": "어플라이드 머티리얼즈",
    "d": "반도체 장비",
    "nm": "Applied Materials",
-   "de": "Chipmaking equipment"
+   "de": "Chipmaking equipment",
+   "g": "tech"
   },
   "LRCX": {
    "ko": "램리서치",
    "d": "반도체 장비",
    "nm": "Lam Research",
-   "de": "Chipmaking equipment"
+   "de": "Chipmaking equipment",
+   "g": "tech"
   },
   "KLAC": {
    "ko": "KLA",
    "d": "반도체 장비",
    "nm": "KLA",
-   "de": "Chipmaking equipment"
+   "de": "Chipmaking equipment",
+   "g": "tech"
   },
   "ARM": {
    "ko": "ARM",
@@ -783,7 +789,8 @@
    "ko": "나이키",
    "d": "스포츠 의류",
    "nm": "Nike",
-   "de": "Sportswear"
+   "de": "Sportswear",
+   "g": "cons"
   },
   "HD": {
    "ko": "홈디포",
@@ -845,7 +852,8 @@
    "ko": "알리바바",
    "d": "중국 온라인 쇼핑",
    "nm": "Alibaba",
-   "de": "Chinese e-commerce"
+   "de": "Chinese e-commerce",
+   "g": "cons"
   },
   "PDD": {
    "ko": "PDD",
@@ -877,13 +885,15 @@
    "ko": "씨 리미티드",
    "d": "동남아 게임·쇼핑",
    "nm": "Sea Ltd",
-   "de": "Southeast Asian games & shopping"
+   "de": "Southeast Asian games & shopping",
+   "g": "cons"
   },
   "MELI": {
    "ko": "메르카도리브레",
    "d": "중남미 온라인 쇼핑",
    "nm": "MercadoLibre",
-   "de": "Latin American e-commerce"
+   "de": "Latin American e-commerce",
+   "g": "cons"
   },
   "BA": {
    "ko": "보잉",
@@ -1577,6 +1587,69 @@
    "g": "cons",
    "nm": "Domino's Pizza",
    "de": "Pizza chain"
+  },
+  "ENTG": {
+   "ko": "엔테그리스",
+   "d": "반도체 소재",
+   "g": "tech",
+   "nm": "Entegris",
+   "de": "Chip materials"
+  },
+  "MKSI": {
+   "ko": "MKS",
+   "d": "반도체 장비 부품",
+   "g": "tech",
+   "nm": "MKS",
+   "de": "Chip equipment parts"
+  },
+  "ACMR": {
+   "ko": "ACM 리서치",
+   "d": "반도체 장비",
+   "g": "tech",
+   "nm": "ACM Research",
+   "de": "Chip equipment"
+  },
+  "VECO": {
+   "ko": "비코",
+   "d": "반도체 장비",
+   "g": "tech",
+   "nm": "Veeco",
+   "de": "Chip equipment"
+  },
+  "ONTO": {
+   "ko": "온투 이노베이션",
+   "d": "반도체 검사 장비",
+   "g": "tech",
+   "nm": "Onto Innovation",
+   "de": "Chip inspection"
+  },
+  "NVMI": {
+   "ko": "노바",
+   "d": "반도체 검사 장비",
+   "g": "tech",
+   "nm": "Nova",
+   "de": "Chip inspection"
+  },
+  "CAMT": {
+   "ko": "캄텍",
+   "d": "반도체 검사 장비",
+   "g": "tech",
+   "nm": "Camtek",
+   "de": "Chip inspection"
+  },
+  "TER": {
+   "ko": "테라다인",
+   "d": "반도체 테스트 장비",
+   "g": "tech",
+   "nm": "Teradyne",
+   "de": "Chip test equipment"
+  },
+  "COHU": {
+   "ko": "코후",
+   "d": "반도체 테스트 장비",
+   "g": "tech",
+   "nm": "Cohu",
+   "de": "Chip test equipment"
   }
  }
 }
